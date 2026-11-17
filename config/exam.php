@@ -8,8 +8,10 @@
 | also has a 20-item Examinee Descriptive Questionnaire (personal data, not scored), left out here.
 | Passing is a general rating of at least 80.00.
 |
-| The CSC does not publish how many items come from each subtest, so the per-section counts below are
-| estimates. Each part lists section slugs (from questions.json) and how many questions to draw from each.
+| Parts follow the CSC scope: Verbal, Analytical (Professional only), Clerical (Sub-Professional only),
+| Numerical and General Information. The CSC does not publish how many items come from each subtest, so the
+| per-section counts below are estimates. Each part maps section slugs (from questions.json) to how many
+| questions to draw from that section.
 */
 
 $generalInformation = [
@@ -17,10 +19,19 @@ $generalInformation = [
     'title' => 'General Information',
     'sections' => [
         'constitution' => 6,
-        'constitution-2' => 4,
-        'ra-6713' => 4,
-        'peace-human-rights' => 3,
-        'environment' => 3,
+        'ra-6713' => 5,
+        'peace-human-rights' => 5,
+        'environment' => 4,
+    ],
+];
+
+$numerical = [
+    'key' => 'numerical',
+    'title' => 'Numerical Ability',
+    'sections' => [
+        'basic-operations' => 13,
+        'number-series' => 12,
+        'word-problems' => 15,
     ],
 ];
 
@@ -36,43 +47,29 @@ return [
                     'key' => 'verbal',
                     'title' => 'Verbal Ability',
                     'sections' => [
-                        'synonyms' => 5,
-                        'antonyms' => 4,
-                        'correct-usage' => 6,
-                        'identifying-errors' => 6,
-                        'paragraph-development' => 2,
+                        'synonyms' => 6,
+                        'antonyms' => 6,
+                        'sentence-completion' => 6,
+                        'error-recognition' => 6,
+                        'paragraph-organization' => 3,
                         'reading-comprehension' => 6,
-                        'kasingkahulugan' => 3,
-                        'kasalungat' => 3,
-                        'kawikaan' => 2,
+                        'kasingkahulugan' => 4,
+                        'kasalungat' => 4,
                         'wastong-gamit' => 4,
                         'pagkilala-sa-mali' => 3,
-                        'pag-unawa-sa-binasa' => 4,
-                        'pagtatalata' => 2,
+                        'pag-unawa-sa-binasa' => 2,
                     ],
                 ],
                 [
                     'key' => 'analytical',
                     'title' => 'Analytical Ability',
                     'sections' => [
-                        'single-word-analogy' => 8,
-                        'double-word-analogy' => 7,
-                        'abstract-reasoning' => 8,
-                        'assumptions-conclusions' => 8,
-                        'data-interpretation' => 5,
-                        'data-sufficiency' => 4,
+                        'word-analogy' => 18,
+                        'assumptions-conclusions' => 13,
+                        'data-interpretation' => 9,
                     ],
                 ],
-                [
-                    'key' => 'numerical',
-                    'title' => 'Numerical Ability',
-                    'sections' => [
-                        'math' => 22,
-                        'word-problems-2' => 8,
-                        'number-series' => 5,
-                        'inductive-reasoning' => 5,
-                    ],
-                ],
+                $numerical,
                 $generalInformation,
             ],
         ],
@@ -85,38 +82,28 @@ return [
                     'key' => 'verbal',
                     'title' => 'Verbal Ability',
                     'sections' => [
-                        'synonyms' => 5,
-                        'antonyms' => 5,
-                        'correct-usage' => 6,
-                        'identifying-errors' => 6,
-                        'paragraph-development' => 2,
+                        'synonyms' => 7,
+                        'antonyms' => 7,
+                        'sentence-completion' => 7,
+                        'error-recognition' => 6,
+                        'paragraph-organization' => 3,
                         'reading-comprehension' => 6,
-                        'kasingkahulugan' => 4,
-                        'kasalungat' => 4,
-                        'kawikaan' => 3,
-                        'wastong-gamit' => 5,
-                        'pagkilala-sa-mali' => 4,
-                        'pag-unawa-sa-binasa' => 3,
-                        'pagtatalata' => 2,
+                        'kasingkahulugan' => 5,
+                        'kasalungat' => 5,
+                        'wastong-gamit' => 4,
+                        'pagkilala-sa-mali' => 3,
+                        'pag-unawa-sa-binasa' => 2,
                     ],
                 ],
                 [
                     'key' => 'clerical',
                     'title' => 'Clerical Ability',
                     'sections' => [
-                        'alphabetizing' => 15,
+                        'filing' => 15,
                         'spelling' => 15,
                     ],
                 ],
-                [
-                    'key' => 'numerical',
-                    'title' => 'Numerical Ability',
-                    'sections' => [
-                        'math' => 25,
-                        'word-problems-2' => 8,
-                        'number-series' => 7,
-                    ],
-                ],
+                $numerical,
                 $generalInformation,
             ],
         ],

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 
 // Progress is kept per browser. Shape:
 // { instant: bool, sections: { [slug]: { picks: {qid: choice}, results: {qid: {...}}, total } } }
-const KEY = 'cse2026-progress-v1';
+const KEY = 'cse2026-progress-v2';
 const EMPTY = { instant: true, sections: {} };
 
 function load() {

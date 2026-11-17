@@ -5,7 +5,7 @@ import Question from './Question';
 // A running or finished mock exam is kept in localStorage, so a refresh or a visit to another page
 // does not reset it. The clock runs from a fixed deadline, like the real exam: leaving does not pause it.
 // Shape: { level, exam, startedAt, deadline, picks: {qid: choice}, result, endedBy: 'you' | 'time', endedAt }
-const KEY = 'cse2026-exam-v1';
+const KEY = 'cse2026-exam-v2';
 
 function loadRun() {
     try { return JSON.parse(localStorage.getItem(KEY)); } catch (e) { return null; }
@@ -66,7 +66,7 @@ function ExamStart({ onStart }) {
             <h1>Take a mock exam</h1>
             <p className="dir">
                 A timed test built like the Career Service Examination pen-and-paper test (CSE-PPT). Questions are drawn
-                at random from this reviewer each time. When the time runs out, the exam closes and is checked
+                at random from this question bank each time. When the time runs out, the exam closes and is checked
                 automatically. You need {info.passing_rate}% to pass.
             </p>
 

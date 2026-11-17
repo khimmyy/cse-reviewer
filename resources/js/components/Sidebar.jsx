@@ -19,7 +19,7 @@ export default function Sidebar({ sections, state }) {
 
     return (
         <aside className="rail">
-            <p className="brand">CSE Reviewer <span>2026</span></p>
+            <p className="brand">CSE Practice <span>2026</span></p>
             <p className="sub">Practice test · Professional and Sub-Professional</p>
 
             <select className="picker" id="picker" aria-label="Go to section" value={pathname} onChange={(e) => navigate(e.target.value)}>
