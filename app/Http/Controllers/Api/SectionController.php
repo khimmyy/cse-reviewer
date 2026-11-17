@@ -39,17 +39,7 @@ class SectionController extends Controller
                 'title' => $p->title,
                 'html' => $p->html,
             ])->values(),
-            'questions' => $section->questions->map(fn ($q) => [
-                'id' => $q->id,
-                'number' => $q->number,
-                'passage_id' => $q->passage_id,
-                'stem' => $q->stem,
-                'options' => $q->options,
-                'image' => $q->image,
-                'image_width' => $q->image_width,
-                'option_images' => $q->option_images,
-                'option_image_widths' => $q->option_image_widths,
-            ])->values(),
+            'questions' => $section->questions->map(fn ($q) => $q->toPublicArray())->values(),
         ]);
     }
 
@@ -65,14 +55,7 @@ class SectionController extends Controller
 
         $results = [];
         foreach ($questions as $q) {
-            $choice = (int) $validated['answers'][$q->id];
-            $results[$q->id] = [
-                'choice' => $choice,
-                'correct' => $q->isCorrect($choice),
-                'answer' => $q->answer,
-                'alt_answer' => $q->alt_answer,
-                'note' => $q->note,
-            ];
+            $results[$q->id] = $q->resultFor((int) $validated['answers'][$q->id]);
         }
 
         return response()->json(['results' => (object) $results]);

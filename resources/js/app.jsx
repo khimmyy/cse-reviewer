@@ -6,6 +6,7 @@ import { useProgress } from './store';
 import Sidebar from './components/Sidebar';
 import Overview from './components/Overview';
 import SectionPage from './components/SectionPage';
+import ExamPage from './components/ExamPage';
 
 function App() {
     const [sections, setSections] = useState(null);
@@ -25,6 +26,7 @@ function App() {
                 {sections && (
                     <Routes>
                         <Route path="/" element={<Overview sections={sections} progress={progress} />} />
+                        <Route path="/exam" element={<ExamPage />} />
                         <Route path="/section/:slug" element={<SectionPage sections={sections} progress={progress} />} />
                         <Route path="*" element={<Overview sections={sections} progress={progress} />} />
                     </Routes>

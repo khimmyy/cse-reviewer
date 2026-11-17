@@ -3,7 +3,7 @@ import React from 'react';
 const LETTERS = 'abcde';
 const html = (__html) => ({ __html });
 
-export default function Question({ q, choice, result, onPick }) {
+export default function Question({ q, choice, result, onPick, locked = false }) {
     const graded = !!result;
     const cls = 'q' + (graded ? (result.correct ? ' right' : ' wrong') : '');
     const hasImages = !!q.option_images;
@@ -27,7 +27,7 @@ export default function Question({ q, choice, result, onPick }) {
                                 else if (i === choice) c += ' no';
                             } else if (i === choice) c += ' sel';
                             return (
-                                <button key={i} type="button" className={c} disabled={graded} onClick={() => onPick(i)}>
+                                <button key={i} type="button" className={c} disabled={graded || locked} onClick={() => onPick(i)}>
                                     <span className="lt">{LETTERS[i]}</span>
                                     {hasImages ? (
                                         <span className="ib">
@@ -42,7 +42,7 @@ export default function Question({ q, choice, result, onPick }) {
                     </div>
                     {graded && (
                         <p className={'verdict ' + (result.correct ? 'r' : 'w')}>
-                            {result.correct ? 'Correct' : `Not quite. The answer is ${LETTERS[result.answer]}.`}
+                            {result.correct ? 'Correct' : `${choice === undefined || choice === null ? 'No answer.' : 'Not quite.'} The answer is ${LETTERS[result.answer]}.`}
                         </p>
                     )}
                     {graded && result.note && <p className="note">{result.note}</p>}

@@ -17,8 +17,11 @@ export default function Overview({ sections, progress }) {
         <>
             <h1>Civil Service Exam Reviewer 2026 practice test</h1>
             <p className="dir">
-                All {total} questions from the reviewer, grouped by section, with the reviewer’s red answers as the key.
-                Pick a section and answer by clicking a choice. Your progress is kept in this browser.
+                {total} questions, grouped by section. Most come from the Civil Service Exam Reviewer 2026, with its red
+                answers as the key; the rest were written to cover the remaining CSC exam topics (R.A. 6713, peace and
+                human rights, environment, data interpretation, spelling and more).
+                Pick a section and answer by clicking a choice, or <Link to="/exam">take a timed mock exam</Link>.
+                Your progress is kept in this browser.
             </p>
 
             <div className="tiles">

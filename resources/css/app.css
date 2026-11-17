@@ -103,3 +103,27 @@ h2.cat2{font:700 14px var(--display);letter-spacing:.09em;text-transform:upperca
   main{padding-top:18px}
 }
 @media (prefers-reduced-motion:no-preference){.meter i{transition:width .25s}}
+/* mock exam: level cards, sticky timer bar, part headings, result summary */
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:8px 0 18px}
+.level{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.level h2{font:700 22px var(--display);margin:0}
+.level .lm{margin:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.level .btn{align-self:flex-start;margin-top:auto}
+table.parts{border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums;width:100%}
+table.parts th,table.parts td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right}
+table.parts th{text-align:left;font-weight:500}
+table.parts thead th{font-weight:600;color:var(--muted);font-size:13px}
+table.parts thead th:not(:first-child){text-align:right}
+.exam-bar .timer{font:600 22px var(--mono);font-variant-numeric:tabular-nums;color:var(--accent);min-width:6.5ch}
+.exam-bar.warn{border-color:var(--sun)} .exam-bar.warn .timer{color:#b07d00}
+.exam-bar.crit{border-color:var(--bad);background:var(--bad-soft)} .exam-bar.crit .timer{color:var(--bad)}
+.error-inline{color:var(--bad);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.part-h{font:700 20px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:6px;margin:34px 0 4px}
+.sec-h{font:600 17px var(--display);margin:18px 0 2px}
+.result{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--bad);border-radius:10px;padding:18px 20px;margin:10px 0 24px;max-width:560px}
+.result.pass-ok{border-left-color:var(--ok)}
+.result p{margin:0 0 8px}
+.result .verdict-big{font:700 15px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--bad)}
+.result.pass-ok .verdict-big{color:var(--ok)}
+.result .big{font:700 48px/1 var(--display);font-variant-numeric:tabular-nums}
+.result table.parts{margin:6px 0 10px}
