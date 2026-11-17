@@ -1,6 +1,6 @@
 # CSE 2026 Practice Test
 
-A practice test for the CSC Career Service Examination (CSE-PPT): 559 questions in 23 sections, written to cover the official exam scope (Verbal, Analytical, Numerical and Clerical Ability, and General Information), plus a timed mock exam for the Professional and Sub-Professional levels.
+A practice test for the CSC Career Service Examination (CSE-PPT): 593 questions in 24 sections, written to cover the official exam scope (Verbal, Analytical, Numerical and Clerical Ability, and General Information), plus a timed mock exam for the Professional and Sub-Professional levels.
 
 - **Backend:** Laravel 13 (PHP 8.3+), SQLite by default
 - **Frontend:** React 19 + React Router, bundled by Vite

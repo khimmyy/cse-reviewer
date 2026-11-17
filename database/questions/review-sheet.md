@@ -2390,257 +2390,402 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 
 </details>
 
+## Abstract Reasoning (Analytical Ability)
+
+*Study each set of figures and find the rule. Then choose the figure that answers the question.*
+
+1. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+2. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+3. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+4. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+5. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+6. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+7. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+8. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+9. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+10. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+11. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+12. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+13. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+14. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+15. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+16. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+17. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+18. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+19. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+20. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+21. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+22. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+23. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+24. Which figure comes next in the series?
+   *(Figure question: open it in the app to see the figures.)*
+
+25. Three of these figures are the same shape turned in different directions. Which figure does NOT belong?
+   *(Figure question: open it in the app to see the figures.)*
+
+26. Three of these figures are the same shape turned in different directions. Which figure does NOT belong?
+   *(Figure question: open it in the app to see the figures.)*
+
+27. Three of these figures are the same shape turned in different directions. Which figure does NOT belong?
+   *(Figure question: open it in the app to see the figures.)*
+
+28. Three of these figures are the same shape turned in different directions. Which figure does NOT belong?
+   *(Figure question: open it in the app to see the figures.)*
+
+29. Which figure completes the second pair in the same way as the first pair?
+   *(Figure question: open it in the app to see the figures.)*
+
+30. Which figure completes the second pair in the same way as the first pair?
+   *(Figure question: open it in the app to see the figures.)*
+
+31. Which figure completes the second pair in the same way as the first pair?
+   *(Figure question: open it in the app to see the figures.)*
+
+32. Which figure completes the second pair in the same way as the first pair?
+   *(Figure question: open it in the app to see the figures.)*
+
+33. Which figure completes the second pair in the same way as the first pair?
+   *(Figure question: open it in the app to see the figures.)*
+
+34. Which figure completes the second pair in the same way as the first pair?
+   *(Figure question: open it in the app to see the figures.)*
+
+<details><summary>Answer key</summary>
+
+1. **b** — The figure turns 90° clockwise each time.  
+2. **a** — The figure turns 90° counterclockwise each time.  
+3. **c** — The figure turns 90° counterclockwise each time.  
+4. **b** — The figure turns 45° counterclockwise each time.  
+5. **b** — The figure turns 45° clockwise each time.  
+6. **a** — The figure turns 45° counterclockwise each time.  
+7. **c** — The figure turns 135° clockwise each time.  
+8. **c** — The number of squares goes up by 2 each time, so the next figure has 9.  
+9. **c** — The number of squares goes up by 1 each time, so the next figure has 8.  
+10. **d** — The number of squares goes up by 1 each time, so the next figure has 5.  
+11. **a** — The number of circles goes up by 1 each time, so the next figure has 9.  
+12. **c** — The number of circles goes up by 1 each time, so the next figure has 5.  
+13. **c** — The number of circles goes up by 2 each time, so the next figure has 10.  
+14. **d** — The shaded square moves 1 place clockwise around the edge each time.  
+15. **d** — The shaded square moves 1 place counterclockwise around the edge each time.  
+16. **c** — The shaded square moves 3 places clockwise around the edge each time.  
+17. **b** — The shaded square moves 1 place clockwise around the edge each time.  
+18. **d** — The shaded square moves 2 places clockwise around the edge each time.  
+19. **d** — The shaded square moves 3 places clockwise around the edge each time.  
+20. **b** — Two things change: the dot moves one corner clockwise, and one line is added each time.  
+21. **a** — Two things change: the dot moves one corner clockwise, and one line is added each time.  
+22. **c** — Two things change: the dot moves one corner clockwise, and one line is added each time.  
+23. **c** — Two things change: the dot moves one corner counterclockwise, and one line is added each time.  
+24. **d** — Two things change: the dot moves one corner counterclockwise, and one line is added each time.  
+25. **c** — The odd one is a mirror image; it cannot be made by turning the others.  
+26. **c** — The odd one is a mirror image; it cannot be made by turning the others.  
+27. **d** — The odd one is a mirror image; it cannot be made by turning the others.  
+28. **a** — The odd one is a mirror image; it cannot be made by turning the others.  
+29. **c** — In the first pair, the figure turns 90° clockwise.  
+30. **d** — In the first pair, the figure turns 90° clockwise.  
+31. **a** — In the first pair, the figure gains one side. So the second figure must also gain one side.  
+32. **c** — In the first pair, the same figure becomes shaded.  
+33. **b** — In the first pair, the figure turns 90° clockwise.  
+34. **a** — In the first pair, the same figure becomes shaded.
+
+</details>
+
 ## Basic Operations (Numerical Ability)
 
 *Compute and choose the correct answer.*
 
 1. 1,250 + 3,875 − 2,460 = ?
-   a. 7,585
+   a. 2,765
    b. 2,665
-   c. 2,765
-   d. 2,565
+   c. 2,565
+   d. 7,585
 
 2. 48 × 25 = ?
-   a. 1,200
-   b. 1,250
-   c. 960
-   d. 1,000
+   a. 960
+   b. 1,000
+   c. 1,200
+   d. 1,250
 
 3. 7,056 ÷ 84 = ?
-   a. 86
-   b. 74
-   c. 84
-   d. 94
+   a. 74
+   b. 86
+   c. 94
+   d. 84
 
 4. 3/4 + 2/3 = ?
-   a. 1 1/2
+   a. 1 1/12
    b. 1 5/12
-   c. 1 1/12
+   c. 1 1/2
    d. 5/7
 
 5. 2 1/2 × 1 1/5 = ?
-   a. 2 3/5
-   b. 3
-   c. 3 1/2
+   a. 3
+   b. 3 1/2
+   c. 2 3/5
    d. 2 1/10
 
 6. 0.25 × 0.4 = ?
-   a. 0.1
-   b. 0.65
-   c. 1
-   d. 0.01
+   a. 0.65
+   b. 0.1
+   c. 0.01
+   d. 1
 
 7. What is 12.5% of 640?
-   a. 75
-   b. 64
+   a. 64
+   b. 8
    c. 80
-   d. 8
+   d. 75
 
 8. 15 − 3 × 4 + 8 ÷ 2 = ?
-   a. 52
-   b. 28
+   a. −1
+   b. 52
    c. 7
-   d. −1
+   d. 28
 
 9. (−8) × (−3) − 10 = ?
-   a. −14
-   b. −34
-   c. 14
-   d. 34
+   a. 34
+   b. 14
+   c. −14
+   d. −34
 
 10. 2³ + 3² = ?
-   a. 12
-   b. 13
-   c. 36
-   d. 17
+   a. 13
+   b. 12
+   c. 17
+   d. 36
 
 11. √144 + √81 = ?
-   a. 21
-   b. 25
-   c. 15
-   d. 225
+   a. 15
+   b. 225
+   c. 25
+   d. 21
 
 12. Express 0.375 as a fraction in lowest terms.
-   a. 5/8
+   a. 3/5
    b. 37/100
    c. 3/8
-   d. 3/5
+   d. 5/8
 
 13. What is the least common multiple (LCM) of 12 and 18?
-   a. 6
-   b. 216
-   c. 36
+   a. 36
+   b. 6
+   c. 216
    d. 72
 
 14. What is the greatest common factor (GCF) of 48 and 72?
-   a. 144
-   b. 12
+   a. 24
+   b. 144
    c. 8
-   d. 24
+   d. 12
 
 15. Round 3,476.528 to the nearest hundredth.
    a. 3,476.5
-   b. 3,500
-   c. 3,476.52
+   b. 3,476.52
+   c. 3,500
    d. 3,476.53
 
 16. 9,045 − 3,768 = ?
-   a. 5,377
-   b. 6,277
-   c. 5,277
-   d. 5,287
+   a. 5,287
+   b. 5,277
+   c. 6,277
+   d. 5,377
 
 17. 326 × 17 = ?
-   a. 5,532
-   b. 5,542
-   c. 5,442
-   d. 5,642
+   a. 5,442
+   b. 5,642
+   c. 5,542
+   d. 5,532
 
 18. 4,368 ÷ 12 = ?
    a. 436
-   b. 346
+   b. 364
    c. 374
-   d. 364
+   d. 346
 
 19. 5/6 − 1/4 = ?
-   a. 5/12
-   b. 1/2
-   c. 2/3
+   a. 2/3
+   b. 5/12
+   c. 1/2
    d. 7/12
 
 20. 3/5 ÷ 9/10 = ?
-   a. 27/50
-   b. 2/3
-   c. 3/2
-   d. 1/3
+   a. 3/2
+   b. 1/3
+   c. 27/50
+   d. 2/3
 
 21. 1.2 + 3.45 + 0.065 = ?
-   a. 4.715
-   b. 4.751
+   a. 5.165
+   b. 4.715
    c. 4.615
-   d. 5.165
+   d. 4.751
 
 22. 6.4 ÷ 0.08 = ?
    a. 800
-   b. 8
-   c. 80
+   b. 80
+   c. 8
    d. 0.8
 
 23. What is 35% of 260?
-   a. 81
+   a. 91
    b. 96
-   c. 91
-   d. 87
+   c. 87
+   d. 81
 
 24. 18 is what percent of 72?
-   a. 40%
+   a. 4%
    b. 18%
-   c. 4%
-   d. 25%
+   c. 25%
+   d. 40%
 
 25. 4² × 2³ = ?
-   a. 256
-   b. 64
-   c. 128
-   d. 48
+   a. 64
+   b. 48
+   c. 256
+   d. 128
 
 26. (12 + 8) ÷ 4 × 3 = ?
    a. 20
-   b. 5/3
-   c. 15
-   d. 14
+   b. 15
+   c. 14
+   d. 5/3
 
 27. −15 + 7 − (−4) = ?
-   a. 4
-   b. −26
-   c. −12
-   d. −4
+   a. −4
+   b. −12
+   c. 4
+   d. −26
 
 28. Express 7/8 as a decimal.
-   a. 0.875
+   a. 0.78
    b. 0.87
    c. 0.825
-   d. 0.78
+   d. 0.875
 
 29. Express 0.45 as a fraction in lowest terms.
    a. 4/9
-   b. 45/10
-   c. 9/20
+   b. 9/20
+   c. 45/10
    d. 9/2
 
 30. What is the least common multiple (LCM) of 8, 12 and 15?
-   a. 240
+   a. 360
    b. 60
-   c. 360
-   d. 120
+   c. 120
+   d. 240
 
 31. What is the greatest common factor (GCF) of 84 and 126?
    a. 42
-   b. 14
+   b. 21
    c. 6
-   d. 21
+   d. 14
 
 32. √(49 × 16) = ?
-   a. 56
-   b. 23
-   c. 28
-   d. 784
+   a. 23
+   b. 28
+   c. 784
+   d. 56
 
 33. Round 58,649 to the nearest thousand.
    a. 58,000
-   b. 59,000
+   b. 58,600
    c. 58,700
-   d. 58,600
+   d. 59,000
 
 34. What is 2/5 of 350?
    a. 140
-   b. 175
-   c. 210
-   d. 70
+   b. 70
+   c. 175
+   d. 210
 
 35. 1 3/4 + 2 5/8 = ?
-   a. 4 1/4
-   b. 4 3/8
+   a. 3 3/8
+   b. 4 1/4
    c. 3 8/12
-   d. 3 3/8
+   d. 4 3/8
 
 <details><summary>Answer key</summary>
 
 1. **b**  
-2. **a**  
-3. **c**  
+2. **c**  
+3. **d**  
 4. **b**  
-5. **b**  
-6. **a**  
+5. **a**  
+6. **b**  
 7. **c**  
 8. **c**  
-9. **c**  
-10. **d**  
-11. **a**  
+9. **b**  
+10. **c**  
+11. **d**  
 12. **c**  
-13. **c**  
-14. **d**  
+13. **a**  
+14. **a**  
 15. **d**  
-16. **c**  
-17. **b**  
-18. **d**  
+16. **b**  
+17. **c**  
+18. **b**  
 19. **d**  
-20. **b**  
-21. **a**  
-22. **c**  
-23. **c**  
-24. **d**  
-25. **c**  
-26. **c**  
-27. **d**  
-28. **a**  
-29. **c**  
-30. **d**  
+20. **d**  
+21. **b**  
+22. **b**  
+23. **a**  
+24. **c**  
+25. **d**  
+26. **b**  
+27. **a**  
+28. **d**  
+29. **b**  
+30. **c**  
 31. **a**  
-32. **c**  
-33. **b**  
+32. **b**  
+33. **d**  
 34. **a**  
-35. **b**
+35. **d**
 
 </details>
 
@@ -2649,230 +2794,230 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 *Find the pattern in each series, then choose the number that comes next.*
 
 1. 2, 6, 18, 54, ___
-   a. 216
-   b. 108
+   a. 108
+   b. 72
    c. 162
-   d. 72
+   d. 216
 
 2. 3, 7, 15, 31, ___
-   a. 47
-   b. 62
-   c. 64
-   d. 63
+   a. 64
+   b. 47
+   c. 63
+   d. 62
 
 3. 1, 4, 9, 16, 25, ___
-   a. 35
-   b. 36
-   c. 49
-   d. 30
+   a. 30
+   b. 35
+   c. 36
+   d. 49
 
 4. 1, 1, 2, 3, 5, 8, ___
-   a. 13
+   a. 11
    b. 12
-   c. 16
-   d. 11
+   c. 13
+   d. 16
 
 5. 100, 95, 85, 70, ___
-   a. 60
-   b. 50
-   c. 55
-   d. 45
+   a. 45
+   b. 55
+   c. 50
+   d. 60
 
 6. 2, 3, 5, 7, 11, 13, ___
-   a. 15
-   b. 16
-   c. 17
-   d. 19
+   a. 17
+   b. 15
+   c. 19
+   d. 16
 
 7. 1, 8, 27, 64, ___
-   a. 216
-   b. 100
+   a. 100
+   b. 216
    c. 125
    d. 81
 
 8. 4, 9, 7, 12, 10, ___
    a. 8
    b. 15
-   c. 14
-   d. 13
+   c. 13
+   d. 14
 
 9. 81, 27, 9, 3, ___
    a. 2
-   b. 0
+   b. 1/3
    c. 1
-   d. 1/3
+   d. 0
 
 10. 2, 4, 12, 48, ___
-   a. 96
-   b. 192
-   c. 144
-   d. 240
+   a. 192
+   b. 144
+   c. 240
+   d. 96
 
 11. 1, 3, 6, 10, 15, ___
-   a. 20
-   b. 18
-   c. 21
-   d. 25
+   a. 21
+   b. 20
+   c. 25
+   d. 18
 
 12. 7, 10, 8, 11, 9, ___
-   a. 12
-   b. 10
-   c. 13
+   a. 13
+   b. 12
+   c. 10
    d. 7
 
 13. 0, 3, 8, 15, 24, ___
-   a. 35
-   b. 36
-   c. 32
-   d. 33
+   a. 36
+   b. 35
+   c. 33
+   d. 32
 
 14. 3, 6, 11, 18, 27, ___
-   a. 40
-   b. 36
-   c. 35
-   d. 38
+   a. 36
+   b. 40
+   c. 38
+   d. 35
 
 15. 120, 60, 20, 5, ___
-   a. 5/2
-   b. 1
-   c. 0
-   d. 2
+   a. 2
+   b. 5/2
+   c. 1
+   d. 0
 
 16. 5, 10, 20, 40, ___
-   a. 60
-   b. 50
-   c. 80
-   d. 100
+   a. 100
+   b. 60
+   c. 50
+   d. 80
 
 17. 1, 2, 4, 7, 11, ___
-   a. 18
-   b. 16
-   c. 14
-   d. 15
+   a. 14
+   b. 18
+   c. 15
+   d. 16
 
 18. 64, 32, 16, 8, ___
    a. 6
-   b. 2
-   c. 0
-   d. 4
+   b. 0
+   c. 4
+   d. 2
 
 19. 2, 5, 10, 17, 26, ___
-   a. 36
-   b. 39
-   c. 35
-   d. 37
+   a. 37
+   b. 36
+   c. 39
+   d. 35
 
 20. 3, 9, 27, 81, ___
-   a. 108
-   b. 243
-   c. 162
-   d. 324
+   a. 162
+   b. 108
+   c. 324
+   d. 243
 
 21. 50, 47, 44, 41, ___
    a. 36
-   b. 38
-   c. 37
-   d. 39
+   b. 39
+   c. 38
+   d. 37
 
 22. 1, 4, 3, 6, 5, ___
-   a. 8
-   b. 4
+   a. 4
+   b. 7
    c. 9
-   d. 7
+   d. 8
 
 23. 2, 6, 12, 20, 30, ___
-   a. 44
-   b. 40
-   c. 42
-   d. 36
+   a. 36
+   b. 42
+   c. 44
+   d. 40
 
 24. 1, 2, 6, 24, 120, ___
    a. 600
    b. 240
-   c. 144
-   d. 720
+   c. 720
+   d. 144
 
 25. 10, 13, 19, 28, 40, ___
-   a. 58
-   b. 55
-   c. 53
-   d. 52
+   a. 53
+   b. 52
+   c. 58
+   d. 55
 
 26. 4, 8, 6, 12, 10, ___
-   a. 20
-   b. 14
+   a. 14
+   b. 16
    c. 8
-   d. 16
+   d. 20
 
 27. 1, 3, 7, 13, 21, ___
-   a. 29
-   b. 30
-   c. 33
+   a. 33
+   b. 29
+   c. 30
    d. 31
 
 28. 96, 48, 24, 12, ___
-   a. 8
-   b. 6
+   a. 6
+   b. 8
    c. 4
    d. 3
 
 29. 11, 22, 33, 44, ___
    a. 45
-   b. 54
-   c. 55
+   b. 55
+   c. 54
    d. 66
 
 30. 2, 3, 6, 11, 18, ___
-   a. 27
-   b. 26
-   c. 29
-   d. 25
+   a. 29
+   b. 25
+   c. 27
+   d. 26
 
 31. 81, 64, 49, 36, ___
-   a. 16
-   b. 25
+   a. 27
+   b. 16
    c. 24
-   d. 27
+   d. 25
 
 32. 5, 6, 8, 11, 15, ___
-   a. 19
-   b. 21
+   a. 21
+   b. 19
    c. 18
    d. 20
 
 <details><summary>Answer key</summary>
 
 1. **c**  
-2. **d**  
-3. **b**  
-4. **a**  
-5. **b**  
-6. **c** — These are the prime numbers.  
+2. **c**  
+3. **c**  
+4. **c**  
+5. **c**  
+6. **a** — These are the prime numbers.  
 7. **c**  
 8. **b** — The pattern alternates +5 and −2.  
 9. **c**  
-10. **d** — Multiply by 2, 3, 4, then 5.  
-11. **c**  
-12. **a** — The pattern alternates +3 and −2.  
-13. **a** — Each term is n² − 1.  
-14. **d** — The differences are 3, 5, 7, 9, then 11.  
-15. **b** — Divide by 2, 3, 4, then 5.  
-16. **c**  
-17. **b** — The differences are 1, 2, 3, 4, then 5.  
-18. **d**  
-19. **d** — Each term is n² + 1.  
-20. **b**  
-21. **b**  
-22. **a** — The pattern alternates +3 and −1.  
-23. **c** — Each term is n × (n + 1).  
-24. **d** — Multiply by 2, 3, 4, 5, then 6.  
-25. **b** — The differences are 3, 6, 9, 12, then 15.  
-26. **a** — The pattern alternates ×2 and −2.  
+10. **c** — Multiply by 2, 3, 4, then 5.  
+11. **a**  
+12. **b** — The pattern alternates +3 and −2.  
+13. **b** — Each term is n² − 1.  
+14. **c** — The differences are 3, 5, 7, 9, then 11.  
+15. **c** — Divide by 2, 3, 4, then 5.  
+16. **d**  
+17. **d** — The differences are 1, 2, 3, 4, then 5.  
+18. **c**  
+19. **a** — Each term is n² + 1.  
+20. **d**  
+21. **c**  
+22. **d** — The pattern alternates +3 and −1.  
+23. **b** — Each term is n × (n + 1).  
+24. **c** — Multiply by 2, 3, 4, 5, then 6.  
+25. **d** — The differences are 3, 6, 9, 12, then 15.  
+26. **d** — The pattern alternates ×2 and −2.  
 27. **d** — The differences are 2, 4, 6, 8, then 10.  
-28. **b**  
-29. **c**  
-30. **a** — The differences are 1, 3, 5, 7, then 9.  
-31. **b**  
+28. **a**  
+29. **b**  
+30. **c** — The differences are 1, 3, 5, 7, then 9.  
+31. **d**  
 32. **d** — The differences are 1, 2, 3, 4, then 5.
 
 </details>
@@ -2884,8 +3029,8 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 1. A worker earns ₱650 a day. After a 5% deduction, how much is the take-home pay for 22 working days?
    a. ₱13,585
    b. ₱14,300
-   c. ₱13,000
-   d. ₱13,650
+   c. ₱13,650
+   d. ₱13,000
 
 2. Ana can finish a report in 6 days and Ben can finish it in 3 days. Working together, how many days will they need?
    a. 9
@@ -2894,76 +3039,76 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
    d. 2
 
 3. A bag priced at ₱1,200 is sold at a 25% discount. What is the sale price?
-   a. ₱950
+   a. ₱900
    b. ₱300
-   c. ₱900
+   c. ₱950
    d. ₱1,175
 
 4. A shirt was sold for ₱780 after a 35% discount. What was the original price?
-   a. ₱1,150
-   b. ₱1,100
-   c. ₱1,200
+   a. ₱1,100
+   b. ₱1,200
+   c. ₱1,150
    d. ₱1,053
 
 5. The ratio of boys to girls in a class of 40 is 3 : 5. How many girls are there?
-   a. 15
+   a. 30
    b. 24
-   c. 25
-   d. 30
+   c. 15
+   d. 25
 
 6. A car travels 240 km in 4 hours. At the same speed, how far will it go in 6.5 hours?
-   a. 360 km
-   b. 400 km
-   c. 390 km
-   d. 420 km
+   a. 390 km
+   b. 420 km
+   c. 360 km
+   d. 400 km
 
 7. How much simple interest does ₱50,000 earn at 6% a year for 3 years?
    a. ₱9,550
-   b. ₱3,000
-   c. ₱9,000
-   d. ₱18,000
+   b. ₱18,000
+   c. ₱3,000
+   d. ₱9,000
 
 8. The average of five numbers is 18. Four of them are 12, 15, 20 and 25. What is the fifth number?
    a. 18
-   b. 16
+   b. 22
    c. 20
-   d. 22
+   d. 16
 
 9. One pipe fills a tank in 4 hours. A drain empties it in 6 hours. If both are open, how many hours will it take to fill the empty tank?
-   a. 10
-   b. 2.4
-   c. 12
-   d. 5
+   a. 2.4
+   b. 10
+   c. 5
+   d. 12
 
 10. A father is three times as old as his son. In 12 years, he will be twice as old as his son. How old is the son now?
    a. 14
    b. 12
-   c. 10
-   d. 18
+   c. 18
+   d. 10
 
 11. The sum of three consecutive even integers is 78. What is the largest?
-   a. 30
-   b. 24
-   c. 28
-   d. 26
+   a. 28
+   b. 30
+   c. 26
+   d. 24
 
 12. 15% of what number is 45?
-   a. 250
-   b. 450
-   c. 300
-   d. 675
+   a. 450
+   b. 250
+   c. 675
+   d. 300
 
 13. How many liters of water must be added to 10 liters of a 30% salt solution to make it a 20% solution?
-   a. 5
-   b. 10
+   a. 10
+   b. 5
    c. 15
    d. 3
 
 14. A rectangle has a perimeter of 56 m. Its length is 4 m more than its width. What is its area?
-   a. 208 m²
-   b. 192 m²
-   c. 180 m²
-   d. 196 m²
+   a. 192 m²
+   b. 208 m²
+   c. 196 m²
+   d. 180 m²
 
 15. A clerk types 45 words per minute. How long will it take to type a 2,700-word report?
    a. 1 hour 30 minutes
@@ -2972,34 +3117,34 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
    d. 1 hour 15 minutes
 
 16. A jar has 25 coins, all ₱5 and ₱10 coins, worth ₱180 in all. How many ₱10 coins are there?
-   a. 14
-   b. 12
-   c. 11
+   a. 12
+   b. 11
+   c. 14
    d. 10
 
 17. Three ballpens cost ₱45. How much do eight ballpens cost?
    a. ₱135
-   b. ₱360
-   c. ₱120
-   d. ₱105
+   b. ₱120
+   c. ₱105
+   d. ₱360
 
 18. A train travels 360 km at 90 km per hour. How many hours does the trip take?
    a. 5
-   b. 3
+   b. 4
    c. 4.5
-   d. 4
+   d. 3
 
 19. Eighteen workers can finish a job in 10 days. At the same rate, how many days will 12 workers need?
-   a. 6.7
-   b. 20
-   c. 12
+   a. 20
+   b. 12
+   c. 6.7
    d. 15
 
 20. The price of a kilo of fish rose from ₱80 to ₱100. What is the percent increase?
-   a. 125%
-   b. 80%
+   a. 20%
+   b. 125%
    c. 25%
-   d. 20%
+   d. 80%
 
 21. An employee earns ₱25,000 a month and 12% is deducted. What is the take-home pay?
    a. ₱22,000
@@ -3009,132 +3154,132 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 
 22. A lot measures 15 m by 8 m. Fencing costs ₱120 per meter. How much will it cost to fence the whole lot?
    a. ₱14,400
-   b. ₱2,760
+   b. ₱5,520
    c. ₱5,280
-   d. ₱5,520
+   d. ₱2,760
 
 23. The sum of two numbers is 50 and their difference is 14. What is the larger number?
    a. 25
    b. 18
-   c. 32
-   d. 36
+   c. 36
+   d. 32
 
 24. Juan is 5 years older than Pedro. The sum of their ages is 41. How old is Pedro?
-   a. 20
-   b. 23
-   c. 16
-   d. 18
+   a. 16
+   b. 18
+   c. 20
+   d. 23
 
 25. ₱10,000 is invested at 5% simple interest a year. How much is in the account after 4 years?
-   a. ₱12,155
+   a. ₱2,000
    b. ₱12,000
    c. ₱10,500
-   d. ₱2,000
+   d. ₱12,155
 
 26. The average of 85, 90, 78 and a fourth score is 86. What is the fourth score?
    a. 89
-   b. 86
+   b. 95
    c. 91
-   d. 95
+   d. 86
 
 27. On a map, 1 cm stands for 5 km. How far apart are two towns that are 7.5 cm apart on the map?
-   a. 12.5 km
-   b. 35 km
-   c. 75 km
+   a. 75 km
+   b. 12.5 km
+   c. 35 km
    d. 37.5 km
 
 28. A 1,200-liter tank is 3/4 full. How many liters are needed to fill it?
-   a. 900
-   b. 250
-   c. 400
-   d. 300
+   a. 300
+   b. 400
+   c. 250
+   d. 900
 
 29. In a class of 50, 30% are boys. How many girls are there?
-   a. 20
-   b. 15
-   c. 30
+   a. 15
+   b. 30
+   c. 20
    d. 35
 
 30. A car uses 8 liters of fuel per 100 km. How many liters does it need for 350 km?
    a. 28
-   b. 35
+   b. 32
    c. 24
-   d. 32
+   d. 35
 
 31. An item costs ₱450 before 12% VAT. How much is it with VAT?
-   a. ₱540
+   a. ₱462
    b. ₱504
-   c. ₱462
-   d. ₱396
+   c. ₱396
+   d. ₱540
 
 32. Two buses leave the same terminal in opposite directions at 60 km/h and 80 km/h. How far apart are they after 3 hours?
-   a. 140 km
-   b. 60 km
-   c. 420 km
-   d. 240 km
+   a. 60 km
+   b. 140 km
+   c. 240 km
+   d. 420 km
 
 33. A mother is four times as old as her daughter. In 5 years, she will be three times as old. How old is the daughter now?
-   a. 5
-   b. 8
-   c. 15
-   d. 10
+   a. 8
+   b. 5
+   c. 10
+   d. 15
 
 34. A family buys 20 kg of rice at ₱52 per kg and 3 kg of sugar at ₱80 per kg. How much do they pay?
-   a. ₱1,340
+   a. ₱1,280
    b. ₱1,040
-   c. ₱1,180
-   d. ₱1,280
+   c. ₱1,340
+   d. ₱1,180
 
 35. How many minutes are there from 9:45 a.m. to 1:20 p.m.?
    a. 215
-   b. 205
-   c. 195
+   b. 195
+   c. 205
    d. 235
 
 36. The sum of three consecutive odd integers is 81. What is the smallest?
-   a. 29
-   b. 23
-   c. 27
-   d. 25
+   a. 23
+   b. 27
+   c. 25
+   d. 29
 
 <details><summary>Answer key</summary>
 
 1. **a**  
 2. **d**  
-3. **c**  
-4. **c**  
-5. **c**  
-6. **c**  
-7. **c**  
+3. **a**  
+4. **b**  
+5. **d**  
+6. **a**  
+7. **d**  
 8. **a**  
-9. **c**  
+9. **d**  
 10. **b**  
-11. **c**  
-12. **c**  
-13. **a**  
-14. **b**  
+11. **a**  
+12. **d**  
+13. **b**  
+14. **a**  
 15. **b**  
-16. **c**  
-17. **c**  
-18. **d**  
+16. **b**  
+17. **b**  
+18. **b**  
 19. **d**  
 20. **c**  
 21. **a**  
-22. **d**  
-23. **c**  
-24. **d**  
+22. **b**  
+23. **d**  
+24. **b**  
 25. **b**  
 26. **c**  
 27. **d**  
-28. **d**  
+28. **a**  
 29. **d**  
 30. **a**  
 31. **b**  
-32. **c**  
-33. **d**  
-34. **d**  
+32. **d**  
+33. **c**  
+34. **a**  
 35. **a**  
-36. **d**
+36. **c**
 
 </details>
 
@@ -3143,130 +3288,130 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 *Names are filed alphabetically by last name, then by first name. Choose the name that comes in the position asked.*
 
 1. Which name should be filed FIRST?
-   a. Santos, Maria
-   b. Santiago, Ana
-   c. Santos, Mario
+   a. Santiago, Ana
+   b. Santos, Mario
+   c. Santos, Maria
    d. Santos, Mark
 
 2. Which name should be filed FIRST?
    a. Reyna, Carlo
-   b. Reyes, Juan
-   c. Reyes, Jose
-   d. Reyes, Joan
+   b. Reyes, Joan
+   c. Reyes, Juan
+   d. Reyes, Jose
 
 3. Which name should be filed FIRST?
-   a. Cruz, Pablo
-   b. Cruz, Paolo
+   a. Cruz, Paolo
+   b. Cruz, Pablo
    c. Cruzado, Liza
    d. Cruz, Pedro
 
 4. Which name should be filed FIRST?
    a. Garcia, Elena
-   b. Garcia, Elmer
-   c. Garcera, Rico
+   b. Garcera, Rico
+   c. Garcia, Elmer
    d. Garces, Tina
 
 5. Which name should be filed FIRST?
-   a. Villareal, Dan
-   b. Villafuerte, Joy
+   a. Villafuerte, Joy
+   b. Villareal, Dan
    c. Villamor, Grace
    d. Villanueva, Ramon
 
 6. Which name should be filed FIRST?
    a. Bautista, Rosa
    b. Bata, Nilo
-   c. Bautista, Rosalie
-   d. Batungbakal, Leo
+   c. Batungbakal, Leo
+   d. Bautista, Rosalie
 
 7. Which name should be filed FIRST?
-   a. Limson, Bea
-   b. Lim, Henrietta
-   c. Lima, Andres
-   d. Lim, Henry
+   a. Lim, Henry
+   b. Limson, Bea
+   c. Lim, Henrietta
+   d. Lima, Andres
 
 8. Which name should be filed FIRST?
    a. Domingo, Carlo
-   b. Domingo, Carla
-   c. Domagas, Ed
-   d. Dominguez, Ana
+   b. Domagas, Ed
+   c. Dominguez, Ana
+   d. Domingo, Carla
 
 9. Which name should be filed FIRST?
-   a. Mendoza, Luz
-   b. Mendiola, Ray
-   c. Mendez, Ivy
-   d. Mendoza, Lucia
+   a. Mendoza, Lucia
+   b. Mendoza, Luz
+   c. Mendiola, Ray
+   d. Mendez, Ivy
 
 10. Which name should be filed FIRST?
    a. Ocampos, Ben
-   b. Ocampo, Tess
-   c. Ocampo, Teodoro
+   b. Ocampo, Teodoro
+   c. Ocampo, Tess
    d. Ocampo, Teresa
 
 11. Which name should be filed LAST?
-   a. Torre, Vic
+   a. Torres, Vicente
    b. Torres, Victor
    c. Torralba, Joy
-   d. Torres, Vicente
+   d. Torre, Vic
 
 12. Which name should be filed LAST?
-   a. Aquino, Benigno
+   a. Aquino, Benjamin
    b. Aquilino, Rosa
-   c. Aquino, Bernard
-   d. Aquino, Benjamin
+   c. Aquino, Benigno
+   d. Aquino, Bernard
 
 13. Which name should be filed LAST?
-   a. Florendo, Gil
-   b. Flores, Nina
-   c. Florencio, Mae
-   d. Flores, Nino
+   a. Flores, Nino
+   b. Florencio, Mae
+   c. Flores, Nina
+   d. Florendo, Gil
 
 14. Which name should be filed LAST?
    a. Ramon, Jun
    b. Ramos, Fidel
-   c. Ramirez, Ana
-   d. Ramos, Fe
+   c. Ramos, Fe
+   d. Ramirez, Ana
 
 15. Which name should be filed LAST?
-   a. Pascua, Rey
+   a. Pasco, Lito
    b. Pascual, Gina
    c. Pascual, Gino
-   d. Pasco, Lito
+   d. Pascua, Rey
 
 16. Which name should be filed FIRST?
-   a. Tan, Albert
-   b. Tan, Alvin
-   c. Tanada, Rex
-   d. Tan, Alfredo
+   a. Tan, Alvin
+   b. Tanada, Rex
+   c. Tan, Alfredo
+   d. Tan, Albert
 
 17. Which name should be filed FIRST?
-   a. Castor, Ben
-   b. Castillo, Ed
-   c. Castro, Diana
-   d. Castro, Dina
+   a. Castro, Dina
+   b. Castor, Ben
+   c. Castillo, Ed
+   d. Castro, Diana
 
 18. Which name should be filed FIRST?
-   a. Moral, Jun
-   b. Morante, Bo
-   c. Morales, Ian
-   d. Morales, Iris
+   a. Morante, Bo
+   b. Morales, Ian
+   c. Morales, Iris
+   d. Moral, Jun
 
 19. Which name should be filed FIRST?
-   a. Gomez, Sara
-   b. Gomez, Sarah
-   c. Gonzales, Al
-   d. Gomes, Paul
+   a. Gomez, Sarah
+   b. Gonzales, Al
+   c. Gomes, Paul
+   d. Gomez, Sara
 
 20. Which name should be filed FIRST?
-   a. Hernandez, Lea
-   b. Herrera, Kim
-   c. Heredia, Joe
-   d. Herrera, Kat
+   a. Heredia, Joe
+   b. Herrera, Kat
+   c. Herrera, Kim
+   d. Hernandez, Lea
 
 21. Which name should be filed FIRST?
-   a. Navales, Sam
-   b. Navarro, Pio
-   c. Navarra, Lou
-   d. Navarro, Pia
+   a. Navarra, Lou
+   b. Navarro, Pia
+   c. Navales, Sam
+   d. Navarro, Pio
 
 22. Which name should be filed FIRST?
    a. Uychaco, Ann
@@ -3275,120 +3420,120 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
    d. Uy, William
 
 23. Which name should be filed FIRST?
-   a. Salas, Ruby
-   b. Salazar, Ramon
-   c. Salcedo, Mia
-   d. Salazar, Rafael
+   a. Salazar, Ramon
+   b. Salas, Ruby
+   c. Salazar, Rafael
+   d. Salcedo, Mia
 
 24. Which name should be filed FIRST?
-   a. Valencia, Ivy
-   b. Valdez, Noel
-   c. Valdez, Nora
+   a. Valdez, Nora
+   b. Valencia, Ivy
+   c. Valdez, Noel
    d. Valdes, Omar
 
 25. Which name should be filed FIRST?
-   a. Abaya, Leo
-   b. Abad, Rica
-   c. Abadilla, Fe
-   d. Abad, Rico
+   a. Abadilla, Fe
+   b. Abad, Rico
+   c. Abad, Rica
+   d. Abaya, Leo
 
 26. Which name should be filed LAST?
    a. Yap, Henry
-   b. Yao, Ming
-   c. Yap, Hector
-   d. Yap, Harold
+   b. Yap, Hector
+   c. Yap, Harold
+   d. Yao, Ming
 
 27. Which name should be filed LAST?
-   a. Dizon, Mario
+   a. Dizon, Mara
    b. Dizo, Ken
-   c. Dison, Ana
-   d. Dizon, Mara
+   c. Dizon, Mario
+   d. Dison, Ana
 
 28. Which name should be filed LAST?
-   a. Sison, Joel
-   b. Sisson, Al
-   c. Sisante, Lyn
-   d. Sison, Joe
+   a. Sison, Joe
+   b. Sison, Joel
+   c. Sisson, Al
+   d. Sisante, Lyn
 
 29. Which name should be filed LAST?
    a. Pinedo, Amy
-   b. Pineda, Rosa
-   c. Pineda, Rosario
+   b. Pineda, Rosario
+   c. Pineda, Rosa
    d. Pinto, Gil
 
 30. Which name should be filed LAST?
-   a. Lopez, Carmelo
-   b. Lopez, Carmina
-   c. Lopes, Dan
-   d. Lopez, Carmen
+   a. Lopez, Carmina
+   b. Lopes, Dan
+   c. Lopez, Carmen
+   d. Lopez, Carmelo
 
 31. Which name should be filed LAST?
    a. Guevarra, Tina
-   b. Guevara, Ella
-   c. Guevarra, Tim
-   d. Guerrero, Max
+   b. Guerrero, Max
+   c. Guevara, Ella
+   d. Guevarra, Tim
 
 32. Which name should be filed LAST?
-   a. Manalo, Joy
-   b. Manalastas, Bea
-   c. Manalo, Joyce
-   d. Manaloto, Ric
+   a. Manalo, Joyce
+   b. Manaloto, Ric
+   c. Manalo, Joy
+   d. Manalastas, Bea
 
 33. Which name should be filed LAST?
    a. Rivera, Lou
-   b. Riviera, Kat
-   c. Rivas, Mel
-   d. Rivera, Louie
+   b. Rivera, Louie
+   c. Riviera, Kat
+   d. Rivas, Mel
 
 34. Which name should be filed LAST?
-   a. Estrella, Mon
+   a. Estrada, Pia
    b. Esteban, Rey
    c. Estrada, Paz
-   d. Estrada, Pia
+   d. Estrella, Mon
 
 35. Which name should be filed LAST?
-   a. Concha, Ben
-   b. Concepcion, Anna
+   a. Concepcion, Anna
+   b. Conde, Vic
    c. Concepcion, Ana
-   d. Conde, Vic
+   d. Concha, Ben
 
 <details><summary>Answer key</summary>
 
-1. **b**  
-2. **d**  
-3. **a**  
-4. **c**  
-5. **b**  
+1. **a**  
+2. **b**  
+3. **b**  
+4. **b**  
+5. **a**  
 6. **b**  
-7. **b**  
-8. **c**  
-9. **c**  
-10. **c**  
+7. **c**  
+8. **b**  
+9. **d**  
+10. **b**  
 11. **b**  
-12. **c**  
-13. **d**  
+12. **d**  
+13. **a**  
 14. **b**  
 15. **c**  
-16. **a**  
-17. **b**  
-18. **a**  
-19. **d**  
-20. **c**  
-21. **a**  
+16. **d**  
+17. **c**  
+18. **d**  
+19. **c**  
+20. **a**  
+21. **c**  
 22. **d**  
-23. **a**  
+23. **b**  
 24. **d**  
-25. **b**  
+25. **c**  
 26. **a**  
-27. **a**  
-28. **b**  
+27. **c**  
+28. **c**  
 29. **d**  
-30. **b**  
+30. **a**  
 31. **a**  
-32. **d**  
-33. **b**  
-34. **a**  
-35. **d**
+32. **b**  
+33. **c**  
+34. **d**  
+35. **b**
 
 </details>
 
@@ -3397,51 +3542,51 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 *Choose the word that is spelled correctly.*
 
 1. Which word is spelled correctly?
-   a. accomodate
-   b. acommodate
-   c. accommodate
+   a. accommodate
+   b. accomodate
+   c. acommodate
    d. acomodate
 
 2. Which word is spelled correctly?
-   a. ocurrence
-   b. occurrance
+   a. occurrence
+   b. ocurrence
    c. occurence
-   d. occurrence
+   d. occurrance
 
 3. Which word is spelled correctly?
    a. separate
-   b. seperate
+   b. separete
    c. seperete
-   d. separete
+   d. seperate
 
 4. Which word is spelled correctly?
-   a. neccesary
-   b. necesary
-   c. neccessary
-   d. necessary
+   a. necessary
+   b. neccesary
+   c. necesary
+   d. neccessary
 
 5. Which word is spelled correctly?
    a. embarrass
-   b. embarras
-   c. embarass
+   b. embarass
+   c. embarras
    d. embbarass
 
 6. Which word is spelled correctly?
    a. maintenance
-   b. maintanance
-   c. maintainance
+   b. maintainance
+   c. maintanance
    d. maintenence
 
 7. Which word is spelled correctly?
-   a. privelege
+   a. privilege
    b. privilage
-   c. priviledge
-   d. privilege
+   c. privelege
+   d. priviledge
 
 8. Which word is spelled correctly?
-   a. receve
-   b. receive
-   c. receeve
+   a. receeve
+   b. receve
+   c. receive
    d. recieve
 
 9. Which word is spelled correctly?
@@ -3451,160 +3596,160 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
    d. conscientious
 
 10. Which word is spelled correctly?
-   a. bureacracy
-   b. bureaucracy
-   c. burocracy
-   d. beaurocracy
+   a. burocracy
+   b. beaurocracy
+   c. bureacracy
+   d. bureaucracy
 
 11. Which word is spelled correctly?
-   a. questionaire
-   b. quessionnaire
-   c. questionnaire
+   a. questionnaire
+   b. questionaire
+   c. quessionnaire
    d. questionnair
 
 12. Which word is spelled correctly?
-   a. laison
+   a. liasion
    b. liason
-   c. liaison
-   d. liasion
+   c. laison
+   d. liaison
 
 13. Which word is spelled correctly?
-   a. commitmant
-   b. commitment
-   c. comitment
-   d. committment
+   a. commitment
+   b. committment
+   c. commitmant
+   d. comitment
 
 14. Which word is spelled correctly?
    a. misellaneous
-   b. miscellaneous
-   c. miscellanous
-   d. miscelaneous
+   b. miscelaneous
+   c. miscellaneous
+   d. miscellanous
 
 15. Which word is spelled correctly?
    a. millennium
-   b. milennium
+   b. milenium
    c. millenium
-   d. milenium
+   d. milennium
 
 16. Which word is spelled correctly?
-   a. definitely
-   b. defenitely
+   a. definitly
+   b. definitely
    c. definately
-   d. definitly
+   d. defenitely
 
 17. Which word is spelled correctly?
-   a. conscence
+   a. consience
    b. conscience
    c. concience
-   d. consience
+   d. conscence
 
 18. Which word is spelled correctly?
-   a. envirnoment
-   b. environmant
-   c. enviroment
+   a. environmant
+   b. enviroment
+   c. envirnoment
    d. environment
 
 19. Which word is spelled correctly?
-   a. govermment
-   b. governmint
+   a. governmint
+   b. govermment
    c. government
    d. goverment
 
 20. Which word is spelled correctly?
-   a. Febuary
-   b. February
-   c. Febraury
-   d. Februrary
+   a. Febraury
+   b. Febuary
+   c. Februrary
+   d. February
 
 21. Which word is spelled correctly?
-   a. reccomend
-   b. recommend
-   c. recomend
-   d. reccommend
+   a. recommend
+   b. reccomend
+   c. reccommend
+   d. recomend
 
 22. Which word is spelled correctly?
-   a. schedule
-   b. schedual
-   c. scedule
-   d. shedule
+   a. scedule
+   b. schedule
+   c. shedule
+   d. schedual
 
 23. Which word is spelled correctly?
-   a. personnel
-   b. pesonnel
-   c. personnell
+   a. personnell
+   b. personnel
+   c. pesonnel
    d. personel
 
 24. Which word is spelled correctly?
-   a. garantee
+   a. guarrantee
    b. guarantee
-   c. guarentee
-   d. guarrantee
+   c. garantee
+   d. guarentee
 
 25. Which word is spelled correctly?
-   a. occasion
-   b. ocasion
+   a. occassion
+   b. occasion
    c. ocassion
-   d. occassion
+   d. ocasion
 
 26. Which word is spelled correctly?
-   a. beginning
-   b. beggining
-   c. begining
+   a. begining
+   b. beginning
+   c. beggining
    d. beginnig
 
 27. Which word is spelled correctly?
    a. calandar
-   b. calendar
+   b. calender
    c. calander
-   d. calender
+   d. calendar
 
 28. Which word is spelled correctly?
-   a. vaccum
-   b. vacum
-   c. vacuum
-   d. vaccuum
+   a. vacum
+   b. vacuum
+   c. vaccuum
+   d. vaccum
 
 29. Which word is spelled correctly?
-   a. pronuncation
-   b. pronunsiation
+   a. pronunsiation
+   b. pronounciation
    c. pronunciation
-   d. pronounciation
+   d. pronuncation
 
 30. Which word is spelled correctly?
-   a. rhytm
-   b. rhythym
-   c. rythm
+   a. rythm
+   b. rhytm
+   c. rhythym
    d. rhythm
 
 31. Which word is spelled correctly?
    a. tommorrow
-   b. tomorow
-   c. tomorrow
-   d. tommorow
+   b. tomorrow
+   c. tommorow
+   d. tomorow
 
 32. Which word is spelled correctly?
-   a. independent
-   b. indepedent
-   c. indipendent
-   d. independant
+   a. indipendent
+   b. independant
+   c. indepedent
+   d. independent
 
 33. Which word is spelled correctly?
-   a. acquantance
-   b. aquaintance
-   c. acquaintance
-   d. acquaintence
+   a. aquaintance
+   b. acquaintence
+   c. acquantance
+   d. acquaintance
 
 34. Which word is spelled correctly?
-   a. reimbursment
-   b. riembursement
-   c. reimbursement
+   a. riembursement
+   b. reimbursement
+   c. reimbursment
    d. reimbersement
 
 35. Which word is spelled correctly?
    a. harass
-   b. haras
-   c. harrass
-   d. harasse
+   b. harasse
+   c. haras
+   d. harrass
 
 36. Which word is spelled correctly?
    a. exaggerate
@@ -3614,40 +3759,40 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 
 <details><summary>Answer key</summary>
 
-1. **c**  
-2. **d**  
+1. **a**  
+2. **a**  
 3. **a**  
-4. **d**  
+4. **a**  
 5. **a**  
 6. **a**  
-7. **d**  
-8. **b**  
+7. **a**  
+8. **c**  
 9. **d**  
-10. **b**  
-11. **c**  
-12. **c**  
-13. **b**  
-14. **b**  
+10. **d**  
+11. **a**  
+12. **d**  
+13. **a**  
+14. **c**  
 15. **a**  
-16. **a**  
+16. **b**  
 17. **b**  
 18. **d**  
 19. **c**  
-20. **b**  
-21. **b**  
-22. **a**  
-23. **a**  
+20. **d**  
+21. **a**  
+22. **b**  
+23. **b**  
 24. **b**  
-25. **a**  
-26. **a**  
-27. **b**  
-28. **c**  
+25. **b**  
+26. **b**  
+27. **d**  
+28. **b**  
 29. **c**  
 30. **d**  
-31. **c**  
-32. **a**  
-33. **c**  
-34. **c**  
+31. **b**  
+32. **d**  
+33. **d**  
+34. **b**  
 35. **a**  
 36. **a**
 
@@ -3659,223 +3804,223 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 
 1. The 1987 Constitution was ratified in a plebiscite held on
    a. February 2, 1987
-   b. June 12, 1987
-   c. October 15, 1986
-   d. February 25, 1986
+   b. October 15, 1986
+   c. February 25, 1986
+   d. June 12, 1987
 
 2. The 1987 Constitution has how many articles?
    a. 18
-   b. 22
-   c. 16
+   b. 16
+   c. 22
    d. 17
 
 3. The Bill of Rights is found in Article
-   a. III
-   b. II
-   c. XIII
-   d. IV
+   a. II
+   b. XIII
+   c. IV
+   d. III
 
 4. The President of the Philippines is elected for
-   a. a single six-year term without reelection
+   a. a six-year term with one reelection
    b. a four-year term with one reelection
-   c. a five-year term without reelection
-   d. a six-year term with one reelection
+   c. a single six-year term without reelection
+   d. a five-year term without reelection
 
 5. A Senator must be at least how many years old on the day of the election?
-   a. 35
-   b. 25
-   c. 30
-   d. 40
-
-6. A Member of the House of Representatives must be at least how many years old on the day of the election?
-   a. 30
+   a. 40
    b. 35
    c. 25
-   d. 21
+   d. 30
+
+6. A Member of the House of Representatives must be at least how many years old on the day of the election?
+   a. 35
+   b. 30
+   c. 21
+   d. 25
 
 7. The Senate is composed of how many Senators?
-   a. 48
+   a. 30
    b. 12
-   c. 30
-   d. 24
+   c. 24
+   d. 48
 
 8. Members of the House of Representatives may serve no more than
-   a. four consecutive terms
-   b. two consecutive terms
-   c. one term
-   d. three consecutive terms
+   a. three consecutive terms
+   b. four consecutive terms
+   c. two consecutive terms
+   d. one term
 
 9. The Supreme Court is composed of
-   a. a Chief Justice and fourteen Associate Justices
-   b. a Chief Justice and twelve Associate Justices
+   a. a Chief Justice and twelve Associate Justices
+   b. a Chief Justice and fourteen Associate Justices
    c. a Chief Justice and ten Associate Justices
    d. fifteen Associate Justices
 
 10. A proclamation of martial law or suspension of the privilege of the writ of habeas corpus may last for a period not exceeding
    a. 6 months
-   b. 30 days
+   b. 60 days
    c. 90 days
-   d. 60 days
+   d. 30 days
 
 11. The sole power to initiate all cases of impeachment belongs to the
    a. House of Representatives
-   b. Senate
-   c. Office of the Ombudsman
+   b. Office of the Ombudsman
+   c. Senate
    d. Supreme Court
 
 12. No person shall be convicted in an impeachment trial without the concurrence of
-   a. two-thirds of all the Members of Congress
+   a. three-fourths of all the Members of the Senate
    b. a majority of all the Members of the Senate
    c. two-thirds of all the Members of the Senate
-   d. three-fourths of all the Members of the Senate
+   d. two-thirds of all the Members of Congress
 
 13. The three independent Constitutional Commissions are the
-   a. Civil Service Commission, Commission on Elections and Commission on Audit
-   b. Commission on Human Rights, Commission on Elections and Civil Service Commission
-   c. Civil Service Commission, Commission on Human Rights and Commission on Audit
-   d. Commission on Elections, Office of the Ombudsman and Commission on Audit
+   a. Civil Service Commission, Commission on Human Rights and Commission on Audit
+   b. Commission on Elections, Office of the Ombudsman and Commission on Audit
+   c. Commission on Human Rights, Commission on Elections and Civil Service Commission
+   d. Civil Service Commission, Commission on Elections and Commission on Audit
 
 14. The Chairman and Commissioners of the Civil Service Commission serve a term of
    a. five years without reappointment
    b. seven years without reappointment
-   c. six years with one reappointment
-   d. seven years with one reappointment
+   c. seven years with one reappointment
+   d. six years with one reappointment
 
 15. To vote, a Filipino citizen must be at least 18 years old and must have resided in the Philippines for at least one year and in the place where they propose to vote for at least
-   a. one year
+   a. two years
    b. six months
-   c. three months
-   d. two years
+   c. one year
+   d. three months
 
 16. Congress may override a presidential veto by a vote of
-   a. two-thirds of the Senate only
+   a. two-thirds of all the Members of each House
    b. a majority of all the Members of each House
-   c. three-fourths of the Members present
-   d. two-thirds of all the Members of each House
+   c. two-thirds of the Senate only
+   d. three-fourths of the Members present
 
 17. Which of the following is prohibited for officers and employees in the civil service?
-   a. Voting in national elections
+   a. Engaging in any electioneering or partisan political campaign
    b. Joining a professional organization
-   c. Engaging in any electioneering or partisan political campaign
+   c. Voting in national elections
    d. Joining a union or employees’ association
 
 18. “Public office is a public trust” is the opening statement of the article on
    a. Declaration of Principles and State Policies
-   b. the Executive Department
-   c. the Civil Service Commission
-   d. Accountability of Public Officers
+   b. Accountability of Public Officers
+   c. the Executive Department
+   d. the Civil Service Commission
 
 19. Amendments through people’s initiative require a petition of at least 12% of all registered voters, with every legislative district represented by at least
-   a. 3% of its registered voters
+   a. 5% of its registered voters
    b. 1% of its registered voters
-   c. 5% of its registered voters
+   c. 3% of its registered voters
    d. 10% of its registered voters
 
 20. The national language of the Philippines is
-   a. English
-   b. Filipino
-   c. Pilipino
-   d. Tagalog
+   a. Pilipino
+   b. Tagalog
+   c. Filipino
+   d. English
 
 21. The President may grant amnesty with the concurrence of
    a. the Commission on Human Rights
    b. a majority of all the Members of Congress
-   c. the Supreme Court
-   d. two-thirds of the Senate
-
-22. A treaty or international agreement becomes valid and effective only when concurred in by
-   a. three-fourths of Congress in joint session
-   b. at least two-thirds of all the Members of the Senate
-   c. a majority of the House of Representatives
+   c. two-thirds of the Senate
    d. the Supreme Court
 
+22. A treaty or international agreement becomes valid and effective only when concurred in by
+   a. at least two-thirds of all the Members of the Senate
+   b. a majority of the House of Representatives
+   c. the Supreme Court
+   d. three-fourths of Congress in joint session
+
 23. A Member of the Supreme Court must be at least how many years old?
-   a. 45
-   b. 40
-   c. 35
-   d. 50
+   a. 35
+   b. 45
+   c. 50
+   d. 40
 
 24. Members of the Supreme Court hold office until they reach the age of
-   a. 65
-   b. 70
-   c. 75
-   d. 60
+   a. 75
+   b. 60
+   c. 65
+   d. 70
 
 25. Natural-born citizens are those who are citizens of the Philippines
-   a. after passing a naturalization exam
-   b. after living in the country for ten years
-   c. by marriage to a Filipino
-   d. from birth, without having to perform any act to acquire or perfect their citizenship
+   a. by marriage to a Filipino
+   b. after passing a naturalization exam
+   c. from birth, without having to perform any act to acquire or perfect their citizenship
+   d. after living in the country for ten years
 
 26. The Vice-President serves a term of six years and may serve no more than
    a. three successive terms
-   b. two successive terms
-   c. four successive terms
+   b. four successive terms
+   c. two successive terms
    d. one term
 
 27. The President must have been a resident of the Philippines for at least how many years immediately before the election?
-   a. Two
-   b. Five
-   c. Ten
-   d. Fifteen
+   a. Fifteen
+   b. Two
+   c. Five
+   d. Ten
 
 28. The Ombudsman and the Deputies serve a term of
-   a. six years with one reappointment
-   b. ten years without reappointment
-   c. five years without reappointment
-   d. seven years without reappointment
+   a. ten years without reappointment
+   b. seven years without reappointment
+   c. six years with one reappointment
+   d. five years without reappointment
 
 29. Under the Declaration of Principles, the separation of Church and State shall be
-   a. decided by Congress
-   b. inviolable
-   c. temporary
-   d. optional
+   a. temporary
+   b. optional
+   c. decided by Congress
+   d. inviolable
 
 30. The constitutional body that audits the accounts of government agencies is the
-   a. Office of the Ombudsman
-   b. Civil Service Commission
+   a. Civil Service Commission
+   b. Commission on Audit
    c. Commission on Elections
-   d. Commission on Audit
+   d. Office of the Ombudsman
 
 31. Party-list representatives make up how much of the total membership of the House of Representatives?
    a. 10 percent
-   b. 25 percent
+   b. 20 percent
    c. 30 percent
-   d. 20 percent
+   d. 25 percent
 
 <details><summary>Answer key</summary>
 
 1. **a**  
 2. **a**  
-3. **a**  
-4. **a**  
-5. **a**  
-6. **c**  
-7. **d**  
-8. **d**  
-9. **a**  
-10. **d**  
+3. **d**  
+4. **c**  
+5. **b**  
+6. **d**  
+7. **c**  
+8. **a**  
+9. **b**  
+10. **b**  
 11. **a**  
 12. **c**  
-13. **a**  
+13. **d**  
 14. **b**  
 15. **b**  
-16. **d**  
-17. **c** — Article IX-B, Section 2(4). The right to self-organization is guaranteed by Section 2(5).  
-18. **d**  
-19. **a**  
-20. **b**  
+16. **a**  
+17. **a** — Article IX-B, Section 2(4). The right to self-organization is guaranteed by Section 2(5).  
+18. **b**  
+19. **c**  
+20. **c**  
 21. **b**  
-22. **b**  
-23. **b**  
-24. **b**  
-25. **d**  
-26. **b**  
-27. **c**  
-28. **d**  
-29. **b**  
-30. **d**  
-31. **d**
+22. **a**  
+23. **d**  
+24. **d**  
+25. **c**  
+26. **c**  
+27. **d**  
+28. **b**  
+29. **d**  
+30. **b**  
+31. **b**
 
 </details>
 
@@ -3884,16 +4029,16 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 *Choose the best answer.*
 
 1. R.A. 6713 is also known as the
-   a. Civil Service Law
-   b. Code of Conduct and Ethical Standards for Public Officials and Employees
-   c. Anti-Graft and Corrupt Practices Act
-   d. Government Procurement Reform Act
+   a. Code of Conduct and Ethical Standards for Public Officials and Employees
+   b. Anti-Graft and Corrupt Practices Act
+   c. Government Procurement Reform Act
+   d. Civil Service Law
 
 2. R.A. 6713 was approved in
    a. 1989
-   b. 1960
-   c. 1991
-   d. 1987
+   b. 1991
+   c. 1987
+   d. 1960
 
 3. Under R.A. 6713, public officials and employees must respond to letters, telegrams and other requests from the public within how many working days from receipt?
    a. 15
@@ -3902,115 +4047,115 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
    d. 30
 
 4. The Statement of Assets, Liabilities and Net Worth (SALN) must be filed on or before
-   a. April 30 of every year
-   b. December 31 of every year
-   c. January 31 of every year
-   d. June 30 of every year
+   a. December 31 of every year
+   b. January 31 of every year
+   c. June 30 of every year
+   d. April 30 of every year
 
 5. SALN stands for
    a. Statement of Assets, Liabilities and Net Worth
    b. Statement of Accounts, Liabilities and Net Income
-   c. Sworn Annual List of Net Worth
-   d. Summary of Assets, Loans and Net Income
+   c. Summary of Assets, Loans and Net Income
+   d. Sworn Annual List of Net Worth
 
 6. Which of the following is NOT one of the norms of conduct listed in Section 4 of R.A. 6713?
    a. Simple living
-   b. Responsiveness to the public
-   c. Political neutrality
-   d. Seniority
+   b. Political neutrality
+   c. Seniority
+   d. Responsiveness to the public
 
 7. “Public officials and employees shall lead modest lives appropriate to their positions and income.” This describes the norm of
-   a. justness and sincerity
-   b. professionalism
-   c. simple living
+   a. simple living
+   b. justness and sincerity
+   c. professionalism
    d. commitment to public interest
 
 8. Providing service to everyone without unfair discrimination, regardless of party affiliation or preference, is the norm of
    a. nationalism and patriotism
-   b. political neutrality
-   c. responsiveness to the public
-   d. commitment to democracy
+   b. commitment to democracy
+   c. political neutrality
+   d. responsiveness to the public
 
 9. “Public officials and employees shall always uphold the public interest over and above personal interest.” This is the norm of
-   a. simple living
-   b. professionalism
-   c. justness and sincerity
+   a. professionalism
+   b. justness and sincerity
+   c. simple living
    d. commitment to public interest
 
 10. Which norm requires public officials to discourage wrong perceptions of their roles as dispensers or peddlers of undue patronage?
-   a. Political neutrality
-   b. Simple living
-   c. Professionalism
-   d. Nationalism and patriotism
+   a. Simple living
+   b. Political neutrality
+   c. Nationalism and patriotism
+   d. Professionalism
 
 11. Under the rules implementing R.A. 6713, which gift may a public employee accept?
-   a. An unsolicited gift of nominal value not given in anticipation of a favor
-   b. Any gift worth less than one month’s salary
-   c. Cash from a client whose application is still pending
-   d. A gift from a supplier bidding for a contract with the office
+   a. Any gift worth less than one month’s salary
+   b. An unsolicited gift of nominal value not given in anticipation of a favor
+   c. A gift from a supplier bidding for a contract with the office
+   d. Cash from a client whose application is still pending
 
 12. Prohibitions on private practice related to one’s former office continue to apply for how long after resignation, retirement or separation?
-   a. Six months
+   a. Five years
    b. One year
-   c. Five years
-   d. Two years
+   c. Two years
+   d. Six months
 
 13. An official with a conflict of interest must divest themselves of their shareholdings or interest within how many days from assumption of office?
    a. 15
    b. 60
-   c. 90
-   d. 30
+   c. 30
+   d. 90
 
 14. Which agency has the primary responsibility for the administration and enforcement of R.A. 6713?
-   a. Civil Service Commission
-   b. Department of Justice
-   c. Office of the Ombudsman
-   d. Commission on Audit
+   a. Commission on Audit
+   b. Office of the Ombudsman
+   c. Civil Service Commission
+   d. Department of Justice
 
 15. Under R.A. 6713, the “family” of a public official means their
-   a. spouse, parents and siblings
-   b. relatives within the fourth civil degree
-   c. spouse and unmarried children under 18 years of age
-   d. children of any age and their spouses
+   a. relatives within the fourth civil degree
+   b. children of any age and their spouses
+   c. spouse, parents and siblings
+   d. spouse and unmarried children under 18 years of age
 
 16. Official papers and documents should contain, as far as practicable, not more than how many signatories?
-   a. Two
-   b. Five
-   c. Seven
-   d. Three
+   a. Seven
+   b. Two
+   c. Three
+   d. Five
 
 17. Using or divulging confidential information officially known to an employee in order to further their private interests is
-   a. allowed with the supervisor’s verbal consent
-   b. prohibited by R.A. 6713
-   c. allowed once the employee has resigned
+   a. allowed once the employee has resigned
+   b. allowed with the supervisor’s verbal consent
+   c. prohibited by R.A. 6713
    d. allowed if done after office hours
 
 18. An administrative violation of R.A. 6713 may be penalized with a fine not exceeding the equivalent of how many months’ salary?
-   a. One
-   b. Six
-   c. Three
+   a. Six
+   b. Three
+   c. One
    d. Twelve
 
 <details><summary>Answer key</summary>
 
-1. **b** — The Anti-Graft and Corrupt Practices Act is R.A. 3019; the procurement law is R.A. 9184.  
+1. **a** — The Anti-Graft and Corrupt Practices Act is R.A. 3019; the procurement law is R.A. 9184.  
 2. **a**  
 3. **a** — Section 5(a). Separate processing times for frontline transactions are set by the Ease of Doing Business Act (R.A. 11032).  
-4. **a**  
+4. **d**  
 5. **a**  
-6. **d** — The eight norms: commitment to public interest, professionalism, justness and sincerity, political neutrality, responsiveness to the public, nationalism and patriotism, commitment to democracy, and simple living.  
-7. **c**  
-8. **b**  
+6. **c** — The eight norms: commitment to public interest, professionalism, justness and sincerity, political neutrality, responsiveness to the public, nationalism and patriotism, commitment to democracy, and simple living.  
+7. **a**  
+8. **c**  
 9. **d**  
-10. **c**  
-11. **a**  
+10. **d**  
+11. **b**  
 12. **b** — Section 7(b).  
 13. **b** — Section 9.  
-14. **a** — Section 12.  
-15. **c**  
-16. **d** — Section 5(c).  
-17. **b**  
-18. **b** — Section 11(a): a fine of up to six months’ salary, suspension of up to one year, or removal, depending on gravity.
+14. **c** — Section 12.  
+15. **d**  
+16. **c** — Section 5(c).  
+17. **c**  
+18. **a** — Section 11(a): a fine of up to six months’ salary, suspension of up to one year, or removal, depending on gravity.
 
 </details>
 
@@ -4019,133 +4164,133 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 *Choose the best answer.*
 
 1. The Universal Declaration of Human Rights was adopted by the UN General Assembly on
-   a. December 10, 1948
-   b. October 24, 1945
-   c. December 16, 1966
-   d. June 26, 1945
+   a. October 24, 1945
+   b. December 16, 1966
+   c. June 26, 1945
+   d. December 10, 1948
 
 2. The independent office created by the 1987 Constitution to investigate human rights violations is the
    a. Commission on Human Rights
-   b. Office of the Solicitor General
-   c. Department of Justice
+   b. Department of Justice
+   c. Office of the Solicitor General
    d. National Bureau of Investigation
 
 3. Human rights are said to be inalienable because they
-   a. can be bought and sold
+   a. are granted by the government
    b. cannot be taken away or given up
-   c. apply only to citizens
-   d. are granted by the government
+   c. can be bought and sold
+   d. apply only to citizens
 
 4. Freedom of speech and the right to vote are examples of
    a. economic, social and cultural rights
-   b. property rights only
-   c. civil and political rights
+   b. civil and political rights
+   c. property rights only
    d. collective or solidarity rights
 
 5. The rights to education, work and health are classified as
-   a. procedural rights
-   b. civil and political rights
-   c. economic, social and cultural rights
-   d. solidarity rights
+   a. civil and political rights
+   b. solidarity rights
+   c. procedural rights
+   d. economic, social and cultural rights
 
 6. The right to development and the right to a healthy environment, held by peoples as a group, are often called
-   a. statutory rights
-   b. third-generation (solidarity) rights
-   c. first-generation rights
-   d. second-generation rights
+   a. third-generation (solidarity) rights
+   b. second-generation rights
+   c. statutory rights
+   d. first-generation rights
 
 7. In peace studies, the mere absence of direct violence such as war is called
-   a. negative peace
+   a. cultural peace
    b. positive peace
    c. structural peace
-   d. cultural peace
+   d. negative peace
 
 8. Harm caused by unjust social systems, such as poverty and discrimination built into institutions, is called
-   a. direct violence
-   b. negative peace
+   a. structural violence
+   b. direct violence
    c. civil disobedience
-   d. structural violence
+   d. negative peace
 
 9. Positive peace refers to
    a. the absence of war only
    b. military strength that deters attacks
-   c. a ceasefire between armed groups
-   d. the presence of justice, equality and conditions that meet people’s needs
+   c. the presence of justice, equality and conditions that meet people’s needs
+   d. a ceasefire between armed groups
 
 10. R.A. 9262 is the
-   a. Anti-Torture Act of 2009
-   b. Safe Spaces Act
-   c. Anti-Violence Against Women and Their Children Act of 2004
-   d. Magna Carta of Women
+   a. Magna Carta of Women
+   b. Anti-Violence Against Women and Their Children Act of 2004
+   c. Anti-Torture Act of 2009
+   d. Safe Spaces Act
 
 11. R.A. 9745 is the
    a. Human Security Act
-   b. Magna Carta for Disabled Persons
-   c. Anti-Torture Act of 2009
-   d. Anti-Trafficking in Persons Act
+   b. Anti-Trafficking in Persons Act
+   c. Magna Carta for Disabled Persons
+   d. Anti-Torture Act of 2009
 
 12. The law that penalizes gender-based sexual harassment in streets, public spaces, online and workplaces is the
-   a. Indigenous Peoples’ Rights Act (R.A. 8371)
-   b. Anti-Torture Act (R.A. 9745)
+   a. Anti-Torture Act (R.A. 9745)
+   b. Safe Spaces Act (R.A. 11313)
    c. Magna Carta of Women (R.A. 9710)
-   d. Safe Spaces Act (R.A. 11313)
+   d. Indigenous Peoples’ Rights Act (R.A. 8371)
 
 13. The law that provides reparation and recognition to victims of human rights violations during the Marcos martial law regime is
-   a. R.A. 9262
+   a. R.A. 9745
    b. R.A. 10368
-   c. R.A. 9745
-   d. R.A. 7610
+   c. R.A. 7610
+   d. R.A. 9262
 
 14. The law that created the Bangsamoro Autonomous Region in Muslim Mindanao (BARMM) is
    a. R.A. 6734
-   b. R.A. 10121
-   c. R.A. 9054
+   b. R.A. 9054
+   c. R.A. 10121
    d. R.A. 11054
 
 15. The law that recognizes and protects the rights of indigenous cultural communities to their ancestral domains is
-   a. R.A. 7160
-   b. R.A. 8371
-   c. R.A. 9710
-   d. R.A. 7277
+   a. R.A. 7277
+   b. R.A. 7160
+   c. R.A. 8371
+   d. R.A. 9710
 
 16. The international treaty that sets out the civil, political, economic, social and cultural rights of children is the
    a. Convention on the Elimination of All Forms of Discrimination Against Women
-   b. UN Convention on the Rights of the Child
-   c. Rome Statute
-   d. Geneva Conventions
+   b. Geneva Conventions
+   c. UN Convention on the Rights of the Child
+   d. Rome Statute
 
 17. The body of law that limits the effects of armed conflict and protects people who are not taking part in the fighting is
-   a. international humanitarian law
-   b. international trade law
-   c. criminal procedure
-   d. administrative law
+   a. administrative law
+   b. international humanitarian law
+   c. international trade law
+   d. criminal procedure
 
 18. The remedy available to a person whose right to life, liberty or security is violated or threatened by an unlawful act of a public official or private individual is the writ of
-   a. amparo
-   b. certiorari
+   a. mandamus
+   b. amparo
    c. kalikasan
-   d. mandamus
+   d. certiorari
 
 <details><summary>Answer key</summary>
 
-1. **a** — December 10 is observed as Human Rights Day. December 16, 1966 is when the two international covenants (ICCPR and ICESCR) were adopted.  
+1. **d** — December 10 is observed as Human Rights Day. December 16, 1966 is when the two international covenants (ICCPR and ICESCR) were adopted.  
 2. **a**  
 3. **b**  
-4. **c**  
-5. **c**  
-6. **b**  
-7. **a**  
-8. **d**  
-9. **d**  
-10. **c**  
-11. **c**  
-12. **d**  
+4. **b**  
+5. **d**  
+6. **a**  
+7. **d**  
+8. **a**  
+9. **c**  
+10. **b**  
+11. **d**  
+12. **b**  
 13. **b**  
 14. **d** — R.A. 6734 and R.A. 9054 were the organic acts of the former ARMM.  
-15. **b**  
-16. **b**  
-17. **a**  
-18. **a**
+15. **c**  
+16. **c**  
+17. **b**  
+18. **b**
 
 </details>
 
@@ -4155,131 +4300,131 @@ Written to cover the CSC Career Service Examination scope: Verbal, Analytical, N
 
 1. R.A. 9003 is the
    a. Ecological Solid Waste Management Act of 2000
-   b. Philippine Clean Water Act of 2004
-   c. Philippine Clean Air Act of 1999
+   b. Philippine Clean Air Act of 1999
+   c. Philippine Clean Water Act of 2004
    d. Climate Change Act of 2009
 
 2. R.A. 8749 is the
    a. Wildlife Resources Conservation and Protection Act
-   b. Philippine Clean Water Act of 2004
-   c. Ecological Solid Waste Management Act of 2000
+   b. Ecological Solid Waste Management Act of 2000
+   c. Philippine Clean Water Act of 2004
    d. Philippine Clean Air Act of 1999
 
 3. R.A. 9275 is the
-   a. Philippine Clean Water Act of 2004
+   a. Philippine Fisheries Code
    b. Toxic Substances and Hazardous Wastes Control Act
    c. Philippine Clean Air Act of 1999
-   d. Philippine Fisheries Code
+   d. Philippine Clean Water Act of 2004
 
 4. The Climate Change Act of 2009 (R.A. 9729) created the
-   a. Department of Environment and Natural Resources
-   b. National Disaster Risk Reduction and Management Council
+   a. National Disaster Risk Reduction and Management Council
+   b. Environmental Management Bureau
    c. Climate Change Commission
-   d. Environmental Management Bureau
+   d. Department of Environment and Natural Resources
 
 5. The lead government agency for the conservation and management of the environment and natural resources is the
-   a. DENR
-   b. DOST
-   c. DILG
-   d. DA
+   a. DA
+   b. DENR
+   c. DOST
+   d. DILG
 
 6. Under R.A. 9003, the barangay facility where recyclable and compostable wastes are sorted and processed is the
-   a. Sanitary Landfill
-   b. Sewage Treatment Plant
+   a. Sewage Treatment Plant
+   b. Transfer Station for Hazardous Waste
    c. Materials Recovery Facility
-   d. Transfer Station for Hazardous Waste
+   d. Sanitary Landfill
 
 7. Which of the following is prohibited under R.A. 9003?
-   a. Segregating waste at the source
-   b. Composting kitchen scraps
-   c. Selling recyclable bottles
-   d. Open burning of solid waste
+   a. Selling recyclable bottles
+   b. Open burning of solid waste
+   c. Composting kitchen scraps
+   d. Segregating waste at the source
 
 8. The legal remedy for environmental damage serious enough to harm the life, health or property of people in two or more cities or provinces is the writ of
-   a. amparo
-   b. habeas data
+   a. habeas data
+   b. kalikasan
    c. habeas corpus
-   d. kalikasan
+   d. amparo
 
 9. The Supreme Court case Oposa v. Factoran is known for recognizing
-   a. the right of fisherfolk to municipal waters
-   b. intergenerational responsibility for a balanced and healthful ecology
-   c. the ban on open-pit mining
-   d. the right to information on public concern
+   a. the ban on open-pit mining
+   b. the right to information on public concern
+   c. intergenerational responsibility for a balanced and healthful ecology
+   d. the right of fisherfolk to municipal waters
 
 10. Under Article II, Section 16 of the 1987 Constitution, the State shall protect and advance the right of the people to
-   a. unlimited use of natural resources
-   b. a balanced and healthful ecology
-   c. own forest land
-   d. free electricity
+   a. own forest land
+   b. free electricity
+   c. a balanced and healthful ecology
+   d. unlimited use of natural resources
 
 11. The Montreal Protocol aims to protect the
    a. oceans, by banning oil tankers
    b. ozone layer, by phasing out ozone-depleting substances
-   c. coral reefs, by banning dynamite fishing
-   d. tropical forests, by banning logging
+   c. tropical forests, by banning logging
+   d. coral reefs, by banning dynamite fishing
 
 12. The Paris Agreement aims to limit global warming to
    a. 5 °C above present levels
-   b. exactly 0 °C above pre-industrial levels
-   c. well below 2 °C above pre-industrial levels
-   d. 3 °C above pre-industrial levels
+   b. 3 °C above pre-industrial levels
+   c. exactly 0 °C above pre-industrial levels
+   d. well below 2 °C above pre-industrial levels
 
 13. The main greenhouse gas released by burning coal, oil and gas is
-   a. oxygen
-   b. argon
-   c. nitrogen
-   d. carbon dioxide
+   a. carbon dioxide
+   b. nitrogen
+   c. oxygen
+   d. argon
 
 14. Excess fertilizer runoff that causes algal blooms and lowers oxygen in lakes and seas is called
-   a. acidification
-   b. desertification
+   a. desertification
+   b. sedimentation
    c. eutrophication
-   d. sedimentation
+   d. acidification
 
 15. Tubbataha Reefs Natural Park, a UNESCO World Heritage Site, is located in the
    a. Philippine Sea
-   b. Sibuyan Sea
-   c. Sulu Sea
+   b. Sulu Sea
+   c. Sibuyan Sea
    d. Celebes Sea
 
 16. Before an environmentally critical project may proceed under the Environmental Impact Statement System (P.D. 1586), it must secure a(n)
-   a. Environmental Compliance Certificate
+   a. Certificate of Eligibility
    b. Mayor’s Permit only
    c. Building Permit only
-   d. Certificate of Eligibility
+   d. Environmental Compliance Certificate
 
 17. Mangrove forests are important mainly because they
    a. are the main source of timber for export
-   b. increase the salt content of rice fields
-   c. prevent rain from reaching the shore
-   d. protect coastlines from storm surges and serve as fish nurseries
+   b. protect coastlines from storm surges and serve as fish nurseries
+   c. increase the salt content of rice fields
+   d. prevent rain from reaching the shore
 
 18. The Philippine Disaster Risk Reduction and Management Act of 2010 is
-   a. R.A. 10121
-   b. R.A. 7586
-   c. R.A. 9147
-   d. R.A. 9729
+   a. R.A. 9729
+   b. R.A. 9147
+   c. R.A. 10121
+   d. R.A. 7586
 
 <details><summary>Answer key</summary>
 
 1. **a**  
 2. **d**  
-3. **a**  
+3. **d**  
 4. **c**  
-5. **a**  
+5. **b**  
 6. **c**  
-7. **d**  
-8. **d**  
-9. **b**  
-10. **b**  
+7. **b**  
+8. **b**  
+9. **c**  
+10. **c**  
 11. **b**  
-12. **c**  
-13. **d**  
+12. **d**  
+13. **a**  
 14. **c**  
-15. **c**  
-16. **a**  
-17. **d**  
-18. **a**
+15. **b**  
+16. **d**  
+17. **b**  
+18. **c**
 
 </details>

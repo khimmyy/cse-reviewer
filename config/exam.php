@@ -64,9 +64,10 @@ return [
                     'key' => 'analytical',
                     'title' => 'Analytical Ability',
                     'sections' => [
-                        'word-analogy' => 18,
-                        'assumptions-conclusions' => 13,
-                        'data-interpretation' => 9,
+                        'word-analogy' => 14,
+                        'assumptions-conclusions' => 10,
+                        'data-interpretation' => 8,
+                        'abstract-reasoning' => 8,
                     ],
                 ],
                 $numerical,

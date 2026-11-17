@@ -230,15 +230,16 @@ const sections = [
 import more from './more-questions.mjs';
 import extraVerbal from './extra-verbal.mjs';
 import extraOther from './extra-other.mjs';
+import abstract from './abstract.mjs';
 
 const CATEGORY_ORDER = ['Verbal Ability', 'Analytical Ability', 'Numerical Ability', 'Clerical Ability', 'General Information'];
 const SECTION_ORDER = ['synonyms', 'antonyms', 'sentence-completion', 'error-recognition', 'paragraph-organization', 'reading-comprehension',
   'kasingkahulugan', 'kasalungat', 'wastong-gamit', 'pagkilala-sa-mali', 'pag-unawa-sa-binasa',
-  'word-analogy', 'assumptions-conclusions', 'data-interpretation',
+  'word-analogy', 'assumptions-conclusions', 'data-interpretation', 'abstract-reasoning',
   'basic-operations', 'number-series', 'word-problems',
   'filing', 'spelling',
   'constitution', 'ra-6713', 'peace-human-rights', 'environment'];
-const all = [...sections, ...more];
+const all = [...sections, ...more, abstract];
 // Append the extra questions (and any extra passages or tables) to their sections.
 for (const extra of [extraVerbal, extraOther]) {
   for (const [id, add] of Object.entries(extra)) {
@@ -264,6 +265,7 @@ const errors = [];
 const out = { sections: [] };
 const letters = 'abcde';
 const fileKey = (name) => name.toLowerCase();
+const seenFigures = new Map();
 
 // Plain-text version of a stem or passage for the Markdown review sheet.
 const plain = (html) => html
@@ -275,8 +277,20 @@ let md = '# CSE Practice Questions\n\nWritten to cover the CSC Career Service Ex
 
 for (const s of all) {
   const items = s.items.map((it, i) => {
-    let stem, opts, ans;
-    if (it.err) {
+    let stem, opts, ans, figure = null;
+    if (it.figure) {
+      // The option pictures are shuffled together; the text choices are just labels.
+      if (new Set(it.options).size !== it.options.length) errors.push(`${s.id} #${i + 1}: two figure choices look the same`);
+      const fingerprint = (it.img || '') + [...it.options].sort().join('');
+      if (seenFigures.has(fingerprint)) errors.push(`${s.id} #${i + 1}: same figures as #${seenFigures.get(fingerprint)}`);
+      seenFigures.set(fingerprint, i + 1);
+      const order = shuffle(it.options.map((_, k) => k));
+      figure = { oimg: order.map((k) => it.options[k]), oimgw: order.map(() => 100) };
+      if (it.img) Object.assign(figure, { img: it.img, imgw: it.imgw });
+      stem = it.stem;
+      opts = order.map((_, k) => `Figure ${letters[k]}`);
+      ans = order.indexOf(0);
+    } else if (it.err) {
       // [[text|a]] -> underlined text with its letter; choices keep a-e order, e = no error.
       const parts = [...it.stem.matchAll(/\[\[(.+?)\|([a-d])\]\]/g)];
       if (parts.map((p) => p[2]).join('') !== 'abcd') errors.push(`${s.id} #${i + 1}: underlines must be a, b, c, d in order`);
@@ -303,6 +317,7 @@ for (const s of all) {
     const item = { n: i + 1, stem, opts, ans };
     if (it.g) item.g = it.g;
     if (it.note) item.note = it.note;
+    if (figure) Object.assign(item, figure);
     return item;
   });
   out.sections.push({ id: s.id, cat: s.cat, title: s.title, dir: s.dir, ...(s.groups ? { groups: s.groups } : {}), items });
@@ -318,7 +333,9 @@ for (const s of all) {
         : `> ${plain(g.html)}\n`);
       lastG = it.g;
     }
-    md += `\n${it.n}. ${plain(it.stem)}\n` + it.opts.map((o, k) => `   ${letters[k]}. ${o}`).join('\n') + '\n';
+    md += `\n${it.n}. ${plain(it.stem)}\n` + (it.oimg
+      ? '   *(Figure question: open it in the app to see the figures.)*'
+      : it.opts.map((o, k) => `   ${letters[k]}. ${o}`).join('\n')) + '\n';
   }
   md += `\n<details><summary>Answer key</summary>\n\n` + items.map((it) => `${it.n}. **${letters[it.ans]}**` + (it.note ? ` — ${it.note}` : '')).join('  \n') + '\n\n</details>\n';
 }
