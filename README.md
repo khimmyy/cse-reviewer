@@ -1,6 +1,6 @@
 # CSE Reviewer 2026 Practice Test
 
-A practice test built from the Civil Service Exam Reviewer 2026: 712 questions in 21 sections.
+A practice test built from the Civil Service Exam Reviewer 2026: 856 questions in 30 sections. Sections such as R.A. 6713, peace and human rights, environment, data interpretation and spelling were written separately to cover the rest of the CSC exam scope; they are not from the reviewer file.
 
 - **Backend:** Laravel 13 (PHP 8.3+), SQLite by default
 - **Frontend:** React 19 + React Router, bundled by Vite
