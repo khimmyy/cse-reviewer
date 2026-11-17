@@ -1,5 +1,5 @@
 // Builds the CSE question bank: ../data/questions.json and a printable review-sheet.md next to this file.
-// Sections are defined below and in more-questions.mjs. Each item is written with the correct choice FIRST; the
+// Sections are defined below and in more-questions.mjs; extra-verbal.mjs and extra-other.mjs add more items to them. Each item is written with the correct choice FIRST; the
 // build shuffles choices (seeded, so output is stable) and records the correct index in `ans`. Math items carry a
 // `calc` value that the build checks against the key, so a wrong key stops the build.
 //
@@ -228,6 +228,8 @@ const sections = [
 
 // ---- build -------------------------------------------------------------------------------------
 import more from './more-questions.mjs';
+import extraVerbal from './extra-verbal.mjs';
+import extraOther from './extra-other.mjs';
 
 const CATEGORY_ORDER = ['Verbal Ability', 'Analytical Ability', 'Numerical Ability', 'Clerical Ability', 'General Information'];
 const SECTION_ORDER = ['synonyms', 'antonyms', 'sentence-completion', 'error-recognition', 'paragraph-organization', 'reading-comprehension',
@@ -237,6 +239,17 @@ const SECTION_ORDER = ['synonyms', 'antonyms', 'sentence-completion', 'error-rec
   'filing', 'spelling',
   'constitution', 'ra-6713', 'peace-human-rights', 'environment'];
 const all = [...sections, ...more];
+// Append the extra questions (and any extra passages or tables) to their sections.
+for (const extra of [extraVerbal, extraOther]) {
+  for (const [id, add] of Object.entries(extra)) {
+    const s = all.find((x) => x.id === id);
+    if (!s) throw new Error(`extra questions for unknown section ${id}`);
+    for (const k of Object.keys(add.groups || {})) if (s.groups?.[k]) throw new Error(`${id}: passage key ${k} already used`);
+    s.groups = { ...(s.groups || {}), ...(add.groups || {}) };
+    if (!Object.keys(s.groups).length) delete s.groups;
+    s.items = [...s.items, ...add.items];
+  }
+}
 all.forEach((s) => {
   if (!CATEGORY_ORDER.includes(s.cat)) throw new Error(`unknown category ${s.cat}`);
   if (!SECTION_ORDER.includes(s.id)) throw new Error(`section ${s.id} missing from SECTION_ORDER`);
