@@ -13,7 +13,10 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        //
+        // Hosts such as Laravel Cloud end HTTPS at a load balancer and forward plain HTTP to the app.
+        // Trusting the proxy headers makes Laravel see the real scheme and client IP, so asset links are
+        // https:// (no mixed-content blocking) and rate limits count each visitor, not the proxy.
+        $middleware->trustProxies(at: '*');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(
