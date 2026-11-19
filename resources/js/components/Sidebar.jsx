@@ -19,11 +19,12 @@ export default function Sidebar({ sections, state }) {
 
     return (
         <aside className="rail">
-            <p className="brand">CSE Reviewer <span>2026</span></p>
+            <p className="brand">CSE Practice <span>2026</span></p>
             <p className="sub">Practice test · Professional and Sub-Professional</p>
 
             <select className="picker" id="picker" aria-label="Go to section" value={pathname} onChange={(e) => navigate(e.target.value)}>
                 <option value="/">Overview</option>
+                <option value="/exam">Mock exam (timed)</option>
                 {groups.map((g) => (
                     <optgroup key={g.category} label={g.category}>
                         {g.items.map((s) => {
@@ -36,6 +37,7 @@ export default function Sidebar({ sections, state }) {
 
             <nav className="nav" aria-label="Sections">
                 <NavLink to="/" end><span>Overview</span></NavLink>
+                <NavLink to="/exam"><span>Mock exam</span><span className="ct">timed</span></NavLink>
                 {groups.map((g) => (
                     <React.Fragment key={g.category}>
                         <div className="cat">{g.category}</div>

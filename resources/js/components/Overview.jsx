@@ -15,10 +15,11 @@ export default function Overview({ sections, progress }) {
 
     return (
         <>
-            <h1>Civil Service Exam Reviewer 2026 practice test</h1>
+            <h1>Civil Service Exam practice test</h1>
             <p className="dir">
-                All {total} questions from the reviewer, grouped by section, with the reviewer’s red answers as the key.
-                Pick a section and answer by clicking a choice. Your progress is kept in this browser.
+                {total} questions written to cover the CSC Career Service Examination scope, grouped by subtest.
+                Pick a section and answer by clicking a choice, or <Link to="/exam">take a timed mock exam</Link>.
+                Your progress is kept in this browser.
             </p>
 
             <div className="tiles">
@@ -51,8 +52,8 @@ export default function Overview({ sections, progress }) {
                 </button>
             </div>
             <p className="hint">
-                Three math items (2, 17 and 31) are left out because their formulas are unreadable in the reviewer file.
-                A yellow note appears on the few items where the reviewer’s marked answer looks doubtful or was missing.
+                Verbal, Numerical and General Information appear on both levels. Analytical Ability is for the
+                Professional level only, and Clerical Ability for the Sub-Professional level only.
             </p>
         </>
     );

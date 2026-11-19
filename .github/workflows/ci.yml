@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: pdo_sqlite, sqlite3
+          coverage: none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install PHP packages
+        run: composer install --no-interaction --prefer-dist --no-progress
+
+      - name: Prepare environment
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+
+      # Rebuilds the question bank from database/questions/*.mjs. The build checks every computed answer;
+      # the diff fails the job if someone edited the sources but forgot to commit the rebuilt files.
+      - name: Question bank builds and is committed
+        run: |
+          node database/questions/build.mjs
+          git diff --exit-code -- database/data/questions.json database/questions/review-sheet.md
+
+      - name: Install JS packages
+        run: npm ci
+
+      - name: Front-end tests
+        run: npm test
+
+      - name: Front-end build
+        run: npm run build
+
+      - name: Back-end tests
+        run: php artisan test

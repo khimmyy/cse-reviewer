@@ -41,6 +41,7 @@ class ReviewerSeeder extends Seeder
 
                 foreach ($s['items'] as $i => $q) {
                     Question::create([
+                        'key' => $s['id'].'-'.$q['n'],
                         'section_id' => $section->id,
                         'passage_id' => isset($q['g']) ? ($passages[$q['g']] ?? null) : null,
                         'number' => $q['n'],

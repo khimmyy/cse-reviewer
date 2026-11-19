@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from 'react';
 
 // Progress is kept per browser. Shape:
 // { instant: bool, sections: { [slug]: { picks: {qid: choice}, results: {qid: {...}}, total } } }
-const KEY = 'cse2026-progress-v1';
+// v3: questions are keyed by their stable key ("synonyms-4"), which survives re-seeding.
+const KEY = 'cse2026-progress-v3';
 const EMPTY = { instant: true, sections: {} };
 
 function load() {

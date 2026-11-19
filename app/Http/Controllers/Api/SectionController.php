@@ -39,40 +39,23 @@ class SectionController extends Controller
                 'title' => $p->title,
                 'html' => $p->html,
             ])->values(),
-            'questions' => $section->questions->map(fn ($q) => [
-                'id' => $q->id,
-                'number' => $q->number,
-                'passage_id' => $q->passage_id,
-                'stem' => $q->stem,
-                'options' => $q->options,
-                'image' => $q->image,
-                'image_width' => $q->image_width,
-                'option_images' => $q->option_images,
-                'option_image_widths' => $q->option_image_widths,
-            ])->values(),
+            'questions' => $section->questions->map(fn ($q) => $q->toPublicArray())->values(),
         ]);
     }
 
-    /** Grade the submitted choices: { "answers": { "<question id>": <choice index> } }. */
+    /** Grade the submitted choices: { "answers": { "<question key>": <choice index> } }. */
     public function check(Request $request, Section $section): JsonResponse
     {
         $validated = $request->validate([
-            'answers' => ['required', 'array', 'min:1'],
+            'answers' => ['required', 'array', 'min:1', 'max:200'],
             'answers.*' => ['required', 'integer', 'min:0', 'max:4'],
         ]);
 
-        $questions = $section->questions()->whereIn('id', array_keys($validated['answers']))->get();
+        $questions = $section->questions()->whereIn('key', array_map('strval', array_keys($validated['answers'])))->get();
 
         $results = [];
         foreach ($questions as $q) {
-            $choice = (int) $validated['answers'][$q->id];
-            $results[$q->id] = [
-                'choice' => $choice,
-                'correct' => $q->isCorrect($choice),
-                'answer' => $q->answer,
-                'alt_answer' => $q->alt_answer,
-                'note' => $q->note,
-            ];
+            $results[$q->key] = $q->resultFor((int) $validated['answers'][$q->key]);
         }
 
         return response()->json(['results' => (object) $results]);

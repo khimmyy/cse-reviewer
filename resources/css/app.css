@@ -103,3 +103,57 @@ h2.cat2{font:700 14px var(--display);letter-spacing:.09em;text-transform:upperca
   main{padding-top:18px}
 }
 @media (prefers-reduced-motion:no-preference){.meter i{transition:width .25s}}
+/* mock exam: level cards, sticky timer bar, part headings, result summary */
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:8px 0 18px}
+.level{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.level h2{font:700 22px var(--display);margin:0}
+.level .lm{margin:0;color:var(--muted);font-variant-numeric:tabular-nums}
+.level .btn{align-self:flex-start;margin-top:auto}
+table.parts{border-collapse:collapse;font-size:14.5px;font-variant-numeric:tabular-nums;width:100%}
+table.parts th,table.parts td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right}
+table.parts th{text-align:left;font-weight:500}
+table.parts thead th{font-weight:600;color:var(--muted);font-size:13px}
+table.parts thead th:not(:first-child){text-align:right}
+.exam-bar .timer{font:600 22px var(--mono);font-variant-numeric:tabular-nums;color:var(--accent);min-width:6.5ch}
+.exam-bar.warn{border-color:var(--sun)} .exam-bar.warn .timer{color:#b07d00}
+.exam-bar.crit{border-color:var(--bad);background:var(--bad-soft)} .exam-bar.crit .timer{color:var(--bad)}
+.error-inline{color:var(--bad);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.part-h{font:700 20px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:6px;margin:34px 0 4px}
+.sec-h{font:600 17px var(--display);margin:18px 0 2px}
+.result{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--bad);border-radius:10px;padding:18px 20px;margin:10px 0 24px;max-width:560px}
+.result.pass-ok{border-left-color:var(--ok)}
+.result p{margin:0 0 8px}
+.result .verdict-big{font:700 15px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--bad)}
+.result.pass-ok .verdict-big{color:var(--ok)}
+.result .big{font:700 48px/1 var(--display);font-variant-numeric:tabular-nums}
+.result table.parts{margin:6px 0 10px}
+/* exam navigator, flags, history, weak areas, screen-reader-only text */
+:root{--warn:#8a6100}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--warn:#f2c94c}}
+:root[data-theme="dark"]{--warn:#f2c94c}
+.exam-bar.warn .timer{color:var(--warn)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.exam-q{position:relative;scroll-margin-top:90px}
+.flag-btn{position:absolute;top:10px;right:12px;z-index:1;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:6px;padding:2px 8px;font-size:12.5px;cursor:pointer}
+.flag-btn:hover{border-color:var(--accent)}
+.flag-btn.on{background:var(--sun);border-color:var(--sun);color:#1b1400;font-weight:600}
+.exam-nav{flex-basis:100%;max-height:min(46vh,340px);overflow-y:auto;border-top:1px solid var(--line);padding-top:10px}
+.nav-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:5px}
+.nq{font:500 12.5px var(--mono);height:32px;border-radius:6px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;position:relative;display:inline-grid;place-items:center;min-width:32px}
+.nq.done{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.nq.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.nq.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.nq.flagged{box-shadow:inset 0 -4px 0 var(--sun)}
+.nq:hover{border-color:var(--accent)}
+.nav-key{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:8px 0 0}
+.nav-key .nq{height:22px;min-width:22px;cursor:default;font-size:11px}
+.history{margin:26px 0 10px}
+.history .tw{margin-bottom:8px}
+.history table.parts th{white-space:nowrap}
+.trend{margin:8px 0 12px;max-width:620px}
+.trend-dir{font-size:13px;white-space:nowrap} .trend-dir.up{color:var(--ok)} .trend-dir.down{color:var(--bad)}
+.ok-t{color:var(--ok);font-weight:600} .bad-t{color:var(--bad);font-weight:600}
+.weak{background:var(--note);border-radius:8px;padding:10px 14px;margin:6px 0 10px}
+.weak p{margin:0 0 4px} .weak ul{margin:0;padding-left:1.2em} .weak li{margin:2px 0}
+.weak a{color:var(--accent);font-weight:600}
+.card .meter{flex:none;min-width:0;width:100%}
