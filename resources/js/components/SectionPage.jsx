@@ -8,12 +8,14 @@ export default function SectionPage({ sections, progress }) {
     const { slug } = useParams();
     const { state, pick, addResults, resetSection, setInstant } = progress;
     const [section, setSection] = useState(null);
-    const [error, setError] = useState(null);
+    const [error, setError] = useState(null); // the section could not be loaded
+    const [gradeError, setGradeError] = useState(null); // checking answers failed; the page stays usable
     const [busy, setBusy] = useState(false);
 
     useEffect(() => {
         setSection(null);
         setError(null);
+        setGradeError(null);
         window.scrollTo(0, 0);
         getSection(slug).then(setSection).catch((e) => setError(e.message));
     }, [slug]);
@@ -28,11 +30,12 @@ export default function SectionPage({ sections, progress }) {
 
     const grade = async (answers) => {
         setBusy(true);
+        setGradeError(null);
         try {
             const { results } = await checkAnswers(slug, answers);
             addResults(slug, results);
         } catch (e) {
-            setError(e.message);
+            setGradeError(e.message);
         } finally {
             setBusy(false);
         }
@@ -74,6 +77,12 @@ export default function SectionPage({ sections, progress }) {
                     <button type="button" className="btn pri" disabled={busy} onClick={checkAll}>Check my answers</button>
                 )}
                 <button type="button" className="btn" onClick={() => { resetSection(slug); window.scrollTo(0, 0); }}>Retake section</button>
+                {gradeError && (
+                    <span className="error-inline" role="alert">
+                        Could not check your answers ({gradeError}). Your choices are saved.{' '}
+                        <button type="button" className="btn" disabled={busy} onClick={checkAll}>Try again</button>
+                    </span>
+                )}
             </div>
 
             <div className={section.monospace ? 'mono' : ''}>

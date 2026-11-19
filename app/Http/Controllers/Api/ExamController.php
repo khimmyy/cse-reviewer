@@ -52,6 +52,8 @@ class ExamController extends Controller
                         'title' => $section->title,
                         'directions' => $section->directions,
                         'monospace' => $section->monospace,
+                        // Choices may be shown in a shuffled order, except where they match labels in the stem.
+                        'fixed_order' => in_array($slug, config('exam.fixed_order_sections', []), true),
                         'passages' => $section->passages->whereIn('id', $passageIds)
                             ->map(fn ($p) => ['id' => $p->id, 'title' => $p->title, 'html' => $p->html])->values(),
                         'questions' => $picked->map(fn (Question $q) => $q->toPublicArray())->values(),
@@ -70,15 +72,16 @@ class ExamController extends Controller
     }
 
     /**
-     * Grade a finished exam. Body: { "question_ids": [...], "answers": { "<id>": <choice> } }.
-     * Every listed question counts toward the score; blanks count as wrong.
+     * Grade a finished exam. Body: { "question_ids": ["<key>", ...], "answers": { "<key>": <choice> } }.
+     * Every listed question counts toward the score; blanks count as wrong. Choices are original indexes,
+     * not the shuffled positions the browser may have shown.
      */
     public function grade(Request $request, string $level): JsonResponse
     {
         $config = $this->level($level);
         $validated = $request->validate([
             'question_ids' => ['required', 'array', 'min:1', 'max:'.$this->total($config)],
-            'question_ids.*' => ['integer', 'distinct'],
+            'question_ids.*' => ['string', 'distinct'],
             'answers' => ['present', 'array'],
             'answers.*' => ['nullable', 'integer', 'min:0', 'max:4'],
         ]);
@@ -92,22 +95,26 @@ class ExamController extends Controller
 
         $questions = Question::query()
             ->join('sections', 'sections.id', '=', 'questions.section_id')
-            ->whereIn('questions.id', $validated['question_ids'])
+            ->whereIn('questions.key', $validated['question_ids'])
             ->whereIn('sections.slug', array_keys($partOf))
-            ->get(['questions.*', 'sections.slug as section_slug']);
+            ->get(['questions.*', 'sections.slug as section_slug', 'sections.title as section_title']);
 
         $results = [];
         $parts = collect($config['parts'])->mapWithKeys(fn ($p) => [
             $p['key'] => ['key' => $p['key'], 'title' => $p['title'], 'correct' => 0, 'total' => 0],
         ])->all();
+        $sections = [];
 
         foreach ($questions as $q) {
-            $choice = $validated['answers'][$q->id] ?? null;
+            $choice = $validated['answers'][$q->key] ?? null;
             $result = $q->resultFor($choice === null ? null : (int) $choice);
-            $results[$q->id] = $result;
+            $results[$q->key] = $result;
             $key = $partOf[$q->section_slug];
             $parts[$key]['total']++;
             $parts[$key]['correct'] += $result['correct'] ? 1 : 0;
+            $sections[$q->section_slug] ??= ['slug' => $q->section_slug, 'title' => $q->section_title, 'correct' => 0, 'total' => 0];
+            $sections[$q->section_slug]['total']++;
+            $sections[$q->section_slug]['correct'] += $result['correct'] ? 1 : 0;
         }
 
         $total = count($results);
@@ -120,6 +127,7 @@ class ExamController extends Controller
             'percent' => $percent,
             'passed' => $percent >= config('exam.passing_rate'),
             'parts' => array_values($parts),
+            'sections' => array_values($sections),
             'results' => (object) $results,
         ]);
     }

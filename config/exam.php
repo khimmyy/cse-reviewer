@@ -38,6 +38,10 @@ $numerical = [
 return [
     'passing_rate' => 80,
 
+    // Sections whose choices refer to labels in the question (a–e under underlined words), so their order
+    // must not be shuffled in the mock exam.
+    'fixed_order_sections' => ['error-recognition', 'pagkilala-sa-mali'],
+
     'levels' => [
         'professional' => [
             'title' => 'Professional',

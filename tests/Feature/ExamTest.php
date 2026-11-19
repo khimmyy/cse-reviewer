@@ -72,7 +72,7 @@ class ExamTest extends TestCase
     {
         $exam = $this->getJson('/api/exams/subprofessional')->json();
         $ids = collect($exam['parts'])->flatMap(fn ($p) => collect($p['sections'])->flatMap(fn ($s) => $s['questions']))->pluck('id');
-        $key = Question::whereIn('id', $ids)->pluck('answer', 'id');
+        $key = Question::whereIn('key', $ids)->pluck('answer', 'key');
 
         // Answer the first 120 correctly and leave the other 25 blank: 120 / 145 = 82.76%.
         $answers = $ids->take(120)->mapWithKeys(fn ($id) => [$id => $key[$id]])->all();

@@ -43,19 +43,19 @@ class SectionController extends Controller
         ]);
     }
 
-    /** Grade the submitted choices: { "answers": { "<question id>": <choice index> } }. */
+    /** Grade the submitted choices: { "answers": { "<question key>": <choice index> } }. */
     public function check(Request $request, Section $section): JsonResponse
     {
         $validated = $request->validate([
-            'answers' => ['required', 'array', 'min:1'],
+            'answers' => ['required', 'array', 'min:1', 'max:200'],
             'answers.*' => ['required', 'integer', 'min:0', 'max:4'],
         ]);
 
-        $questions = $section->questions()->whereIn('id', array_keys($validated['answers']))->get();
+        $questions = $section->questions()->whereIn('key', array_map('strval', array_keys($validated['answers'])))->get();
 
         $results = [];
         foreach ($questions as $q) {
-            $results[$q->id] = $q->resultFor((int) $validated['answers'][$q->id]);
+            $results[$q->key] = $q->resultFor((int) $validated['answers'][$q->key]);
         }
 
         return response()->json(['results' => (object) $results]);

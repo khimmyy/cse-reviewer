@@ -20,11 +20,14 @@ class Question extends Model
         return $this->belongsTo(Section::class);
     }
 
-    /** What the browser may see: everything except the answer key and note. */
+    /**
+     * What the browser may see: everything except the answer key and note.
+     * The browser knows each question by its stable key, so "id" here is the key, not the database id.
+     */
     public function toPublicArray(): array
     {
         return [
-            'id' => $this->id,
+            'id' => $this->key,
             'number' => $this->number,
             'passage_id' => $this->passage_id,
             'stem' => $this->stem,
